@@ -1,0 +1,2402 @@
+﻿[CustomCards]
+	[
+		{
+			"name": "Condemned Innocence",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{W}",
+			"type": "Sorcery",
+			"collector_number": "3",
+			"image_uris": {
+				"en": "https://provocativemtg.github.io/sets/VWP-files/img/0.png"
+			}
+		},
+		{
+			"name": "Bell of the Condemned",
+			"rarity": "uncommon",
+			"mana_cost": "{3}",
+			"type": "Artifact",
+			"collector_number": "167",
+			"image_uris": {
+				"en": "https://provocativemtg.github.io/sets/VWP-files/img/1.png"
+			}
+		},
+		{
+			"name": "Puckering Scavenger",
+			"rarity": "common",
+			"mana_cost": "{1}{G}",
+			"type": "Creature — Horror",
+			"collector_number": "134",
+			"image_uris": {
+				"en": "https://provocativemtg.github.io/sets/VWP-files/img/2.png"
+			}
+		},
+		{
+			"name": "Shipyard Predator",
+			"rarity": "common",
+			"mana_cost": "{3}{R}",
+			"type": "Creature — Shark",
+			"collector_number": "112",
+			"image_uris": {
+				"en": "https://provocativemtg.github.io/sets/VWP-files/img/3.png"
+			}
+		},
+		{
+			"name": "King of the Currents",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{R}{G}",
+			"type": "Creature — Crocodile Jellyfish",
+			"collector_number": "155",
+			"image_uris": {
+				"en": "https://provocativemtg.github.io/sets/VWP-files/img/4.png"
+			}
+		},
+		{
+			"name": "Reef Emissary",
+			"rarity": "common",
+			"mana_cost": "{2}{G}",
+			"type": "Creature — Merfolk",
+			"collector_number": "135",
+			"image_uris": {
+				"en": "https://provocativemtg.github.io/sets/VWP-files/img/5.png"
+			}
+		},
+		{
+			"name": "Size Disparity",
+			"rarity": "common",
+			"mana_cost": "{1}{U}",
+			"type": "Instant",
+			"collector_number": "53",
+			"image_uris": {
+				"en": "https://provocativemtg.github.io/sets/VWP-files/img/6.png"
+			}
+		},
+		{
+			"name": "Black Communion",
+			"rarity": "common",
+			"mana_cost": "{2}{B}",
+			"type": "Sorcery",
+			"collector_number": "62",
+			"image_uris": {
+				"en": "https://provocativemtg.github.io/sets/VWP-files/img/7.png"
+			}
+		},
+		{
+			"name": "Lonely Wanderer",
+			"rarity": "common",
+			"mana_cost": "{1}{W}",
+			"type": "Creature — Merfolk Scout",
+			"collector_number": "17",
+			"image_uris": {
+				"en": "https://provocativemtg.github.io/sets/VWP-files/img/8.png"
+			}
+		},
+		{
+			"name": "Augur of Agonies",
+			"rarity": "common",
+			"mana_cost": "{2}{B}",
+			"type": "Creature — Merfolk Warlock",
+			"collector_number": "61",
+			"image_uris": {
+				"en": "https://provocativemtg.github.io/sets/VWP-files/img/9.png"
+			}
+		},
+		{
+			"name": "Merfolk Siltsifter",
+			"rarity": "common",
+			"mana_cost": "{1}{U}",
+			"type": "Creature — Merfolk Scout",
+			"collector_number": "47",
+			"image_uris": {
+				"en": "https://provocativemtg.github.io/sets/VWP-files/img/10.png"
+			}
+		},
+		{
+			"name": "Bleached Stalker",
+			"rarity": "common",
+			"mana_cost": "{4}{W}{W}",
+			"type": "Creature — Crab",
+			"collector_number": "2",
+			"image_uris": {
+				"en": "https://provocativemtg.github.io/sets/VWP-files/img/11.png"
+			}
+		},
+		{
+			"name": "Blood Trench Horror",
+			"rarity": "common",
+			"mana_cost": "{2}{R}",
+			"type": "Creature — Merfolk Vampire Horror",
+			"collector_number": "91",
+			"image_uris": {
+				"en": "https://provocativemtg.github.io/sets/VWP-files/img/12.png"
+			}
+		},
+		{
+			"name": "Stand in Defiance",
+			"rarity": "common",
+			"mana_cost": "{R}",
+			"type": "Instant",
+			"collector_number": "113",
+			"image_uris": {
+				"en": "https://provocativemtg.github.io/sets/VWP-files/img/13.png"
+			}
+		},
+		{
+			"name": "Undead Ironblood",
+			"rarity": "common",
+			"mana_cost": "{1}{G}",
+			"type": "Creature — Zombie",
+			"collector_number": "144",
+			"image_uris": {
+				"en": "https://provocativemtg.github.io/sets/VWP-files/img/14.png"
+			}
+		},
+		{
+			"name": "Kelp Revenant",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{G}",
+			"type": "Creature — Plant Zombie",
+			"collector_number": "126",
+			"image_uris": {
+				"en": "https://provocativemtg.github.io/sets/VWP-files/img/15.png"
+			}
+		},
+		{
+			"name": "One with the School",
+			"rarity": "common",
+			"mana_cost": "{1}{W}",
+			"type": "Instant",
+			"collector_number": "21",
+			"image_uris": {
+				"en": "https://provocativemtg.github.io/sets/VWP-files/img/16.png"
+			}
+		},
+		{
+			"name": "Mistress of Pain",
+			"rarity": "uncommon",
+			"mana_cost": "{B}{R}",
+			"type": "Creature — Merfolk Zombie",
+			"collector_number": "158",
+			"image_uris": {
+				"en": "https://provocativemtg.github.io/sets/VWP-files/img/17.png"
+			}
+		},
+		{
+			"name": "Encrusted Darkweaver",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{B}",
+			"type": "Creature — Merfolk Warlock",
+			"collector_number": "70",
+			"image_uris": {
+				"en": "https://provocativemtg.github.io/sets/VWP-files/img/18.png"
+			}
+		},
+		{
+			"name": "Narkron Monarch",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{G}{G}",
+			"type": "Creature — Horror Noble",
+			"collector_number": "133",
+			"image_uris": {
+				"en": "https://provocativemtg.github.io/sets/VWP-files/img/19.png"
+			}
+		},
+		{
+			"name": "Ascend Drenched in Blood",
+			"rarity": "uncommon",
+			"mana_cost": "{3}{B}",
+			"type": "Sorcery",
+			"collector_number": "60",
+			"image_uris": {
+				"en": "https://provocativemtg.github.io/sets/VWP-files/img/20.png"
+			}
+		},
+		{
+			"name": "Nettle Shepherd",
+			"rarity": "common",
+			"mana_cost": "{3}{B}",
+			"type": "Creature — Merfolk Warlock",
+			"collector_number": "79",
+			"image_uris": {
+				"en": "https://provocativemtg.github.io/sets/VWP-files/img/21.png"
+			}
+		},
+		{
+			"name": "Twinjaw Stalker",
+			"rarity": "common",
+			"mana_cost": "{G}",
+			"type": "Creature — Merfolk Horror",
+			"collector_number": "143",
+			"image_uris": {
+				"en": "https://provocativemtg.github.io/sets/VWP-files/img/22.png"
+			}
+		},
+		{
+			"name": "Surface Trading",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{G}",
+			"type": "Enchantment",
+			"collector_number": "140",
+			"image_uris": {
+				"en": "https://provocativemtg.github.io/sets/VWP-files/img/23.png"
+			}
+		},
+		{
+			"name": "Segmented Chelicerate",
+			"rarity": "common",
+			"mana_cost": "{3}{B}",
+			"type": "Creature — Kraken",
+			"collector_number": "84",
+			"image_uris": {
+				"en": "https://provocativemtg.github.io/sets/VWP-files/img/24.png"
+			}
+		},
+		{
+			"name": "Last Voyage",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{B}",
+			"type": "Instant",
+			"collector_number": "76",
+			"image_uris": {
+				"en": "https://provocativemtg.github.io/sets/VWP-files/img/25.png"
+			}
+		},
+		{
+			"name": "Drown in the Dark",
+			"rarity": "common",
+			"mana_cost": "{1}{U}",
+			"type": "Instant",
+			"collector_number": "36",
+			"image_uris": {
+				"en": "https://provocativemtg.github.io/sets/VWP-files/img/26.png"
+			}
+		},
+		{
+			"name": "Sandswept Hermit",
+			"rarity": "common",
+			"mana_cost": "{1}{G}",
+			"type": "Creature — Crab",
+			"collector_number": "136",
+			"image_uris": {
+				"en": "https://provocativemtg.github.io/sets/VWP-files/img/27.png"
+			}
+		},
+		{
+			"name": "Resonating Buoy",
+			"rarity": "uncommon",
+			"mana_cost": "{3}",
+			"type": "Artifact",
+			"collector_number": "174",
+			"image_uris": {
+				"en": "https://provocativemtg.github.io/sets/VWP-files/img/28.png"
+			}
+		},
+		{
+			"name": "Prophetic Prism",
+			"rarity": "common",
+			"mana_cost": "{2}",
+			"type": "Artifact",
+			"collector_number": "173",
+			"image_uris": {
+				"en": "https://provocativemtg.github.io/sets/VWP-files/img/29.png"
+			}
+		},
+		{
+			"name": "Under Threat",
+			"rarity": "common",
+			"mana_cost": "{1}{U}",
+			"type": "Instant",
+			"collector_number": "58",
+			"image_uris": {
+				"en": "https://provocativemtg.github.io/sets/VWP-files/img/30.png"
+			}
+		},
+		{
+			"name": "False Lure",
+			"rarity": "uncommon",
+			"mana_cost": "{B}",
+			"type": "Instant",
+			"collector_number": "72",
+			"image_uris": {
+				"en": "https://provocativemtg.github.io/sets/VWP-files/img/31.png"
+			}
+		},
+		{
+			"name": "Inkshrouded Cetacean",
+			"rarity": "common",
+			"mana_cost": "{4}{B}{B}",
+			"type": "Creature — Whale",
+			"collector_number": "74",
+			"image_uris": {
+				"en": "https://provocativemtg.github.io/sets/VWP-files/img/32.png"
+			}
+		},
+		{
+			"name": "Yearling Shepherd",
+			"rarity": "uncommon",
+			"mana_cost": "{6}{B}{G}",
+			"type": "Creature — Octopus",
+			"collector_number": "165",
+			"image_uris": {
+				"en": "https://provocativemtg.github.io/sets/VWP-files/img/33.png"
+			}
+		},
+		{
+			"name": "Eldritch Pactmaker",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{W}{B}",
+			"type": "Creature — Horror",
+			"collector_number": "153",
+			"image_uris": {
+				"en": "https://provocativemtg.github.io/sets/VWP-files/img/34.png"
+			}
+		},
+		{
+			"name": "Conqueror of Fathoms",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{R}{W}",
+			"type": "Creature — Human Survivor",
+			"collector_number": "150",
+			"image_uris": {
+				"en": "https://provocativemtg.github.io/sets/VWP-files/img/35.png"
+			}
+		},
+		{
+			"name": "Sanctum Matron",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{G}{W}",
+			"type": "Creature — Beast",
+			"collector_number": "161",
+			"image_uris": {
+				"en": "https://provocativemtg.github.io/sets/VWP-files/img/36.png"
+			}
+		},
+		{
+			"name": "Tyrant of the Coral Crags",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{G}{U}",
+			"type": "Creature — Dragon Kraken",
+			"collector_number": "163",
+			"image_uris": {
+				"en": "https://provocativemtg.github.io/sets/VWP-files/img/37.png"
+			}
+		},
+		{
+			"name": "Angler of Souls",
+			"rarity": "uncommon",
+			"mana_cost": "{3}{U}{B}{B}",
+			"type": "Creature — Zombie Leviathan",
+			"collector_number": "146",
+			"image_uris": {
+				"en": "https://provocativemtg.github.io/sets/VWP-files/img/38.png"
+			}
+		},
+		{
+			"name": "Deep Sea Trawler",
+			"rarity": "uncommon",
+			"mana_cost": "{W}{U}",
+			"type": "Artifact — Vehicle",
+			"collector_number": "151",
+			"image_uris": {
+				"en": "https://provocativemtg.github.io/sets/VWP-files/img/39.png"
+			}
+		},
+		{
+			"name": "Salvager Deployment",
+			"rarity": "common",
+			"mana_cost": "{1}{R}",
+			"type": "Sorcery",
+			"collector_number": "109",
+			"image_uris": {
+				"en": "https://provocativemtg.github.io/sets/VWP-files/img/40.png"
+			}
+		},
+		{
+			"name": "Translucent Guardian",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{G}",
+			"type": "Creature — Merfolk Warrior",
+			"collector_number": "142",
+			"image_uris": {
+				"en": "https://provocativemtg.github.io/sets/VWP-files/img/41.png"
+			}
+		},
+		{
+			"name": "Leviathan Egg",
+			"rarity": "uncommon",
+			"mana_cost": "{G}{U}",
+			"type": "Artifact",
+			"collector_number": "156",
+			"image_uris": {
+				"en": "https://provocativemtg.github.io/sets/VWP-files/img/42.png"
+			}
+		},
+		{
+			"name": "Pressurized Divesuit",
+			"rarity": "common",
+			"mana_cost": "{2}",
+			"type": "Artifact — Equipment",
+			"collector_number": "172",
+			"image_uris": {
+				"en": "https://provocativemtg.github.io/sets/VWP-files/img/43.png"
+			}
+		},
+		{
+			"name": "Pearlsteel Explorer",
+			"rarity": "common",
+			"mana_cost": "{3}{U}",
+			"type": "Creature — Human Survivor",
+			"collector_number": "51",
+			"image_uris": {
+				"en": "https://provocativemtg.github.io/sets/VWP-files/img/44.png"
+			}
+		},
+		{
+			"name": "Corpse Puppet",
+			"rarity": "uncommon",
+			"mana_cost": "{B}",
+			"type": "Creature — Zombie Horror",
+			"collector_number": "64",
+			"image_uris": {
+				"en": "https://provocativemtg.github.io/sets/VWP-files/img/45.png"
+			}
+		},
+		{
+			"name": "Crewmate's Sabotage",
+			"rarity": "common",
+			"mana_cost": "{2}{B}",
+			"type": "Sorcery",
+			"collector_number": "66",
+			"image_uris": {
+				"en": "https://provocativemtg.github.io/sets/VWP-files/img/46.png"
+			}
+		},
+		{
+			"name": "Beckoning Memory",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{W}{B}{B}",
+			"type": "Sorcery",
+			"collector_number": "147",
+			"image_uris": {
+				"en": "https://provocativemtg.github.io/sets/VWP-files/img/47.png"
+			}
+		},
+		{
+			"name": "Possessive Caress",
+			"rarity": "common",
+			"mana_cost": "{1}{B}",
+			"type": "Sorcery",
+			"collector_number": "81",
+			"image_uris": {
+				"en": "https://provocativemtg.github.io/sets/VWP-files/img/48.png"
+			}
+		},
+		{
+			"name": "Sentimental Keepsake",
+			"rarity": "common",
+			"mana_cost": "{R}",
+			"type": "Artifact",
+			"collector_number": "110",
+			"image_uris": {
+				"en": "https://provocativemtg.github.io/sets/VWP-files/img/49.png"
+			}
+		},
+		{
+			"name": "Seize Upon",
+			"rarity": "common",
+			"mana_cost": "{B}",
+			"type": "Sorcery",
+			"collector_number": "85",
+			"image_uris": {
+				"en": "https://provocativemtg.github.io/sets/VWP-files/img/50.png"
+			}
+		},
+		{
+			"name": "Escorted Diver",
+			"rarity": "common",
+			"mana_cost": "{2}{W}",
+			"type": "Creature — Human Survivor",
+			"collector_number": "6",
+			"image_uris": {
+				"en": "https://provocativemtg.github.io/sets/VWP-files/img/51.png"
+			}
+		},
+		{
+			"name": "Freeport Steelcutter",
+			"rarity": "uncommon",
+			"mana_cost": "{W}",
+			"type": "Creature — Human Survivor",
+			"collector_number": "9",
+			"image_uris": {
+				"en": "https://provocativemtg.github.io/sets/VWP-files/img/52.png"
+			}
+		},
+		{
+			"name": "Teluir Clutchtender",
+			"rarity": "common",
+			"mana_cost": "{2}{W}",
+			"type": "Creature — Octopus Shapeshifter",
+			"collector_number": "29",
+			"image_uris": {
+				"en": "https://provocativemtg.github.io/sets/VWP-files/img/53.png"
+			}
+		},
+		{
+			"name": "Pursued Survivor",
+			"rarity": "common",
+			"mana_cost": "{1}{B}",
+			"type": "Creature — Human Survivor",
+			"collector_number": "82",
+			"image_uris": {
+				"en": "https://provocativemtg.github.io/sets/VWP-files/img/54.png"
+			}
+		},
+		{
+			"name": "To Battle Stations",
+			"rarity": "common",
+			"mana_cost": "{3}{R}",
+			"type": "Sorcery",
+			"collector_number": "116",
+			"image_uris": {
+				"en": "https://provocativemtg.github.io/sets/VWP-files/img/55.png"
+			}
+		},
+		{
+			"name": "Expert Explorers",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{R}",
+			"type": "Creature — Human Survivor",
+			"collector_number": "100",
+			"image_uris": {
+				"en": "https://provocativemtg.github.io/sets/VWP-files/img/56.png"
+			}
+		},
+		{
+			"name": "Lost Recruit",
+			"rarity": "common",
+			"mana_cost": "{W}",
+			"type": "Creature — Human Survivor",
+			"collector_number": "18",
+			"image_uris": {
+				"en": "https://provocativemtg.github.io/sets/VWP-files/img/57.png"
+			}
+		},
+		{
+			"name": "Incursion",
+			"rarity": "uncommon",
+			"mana_cost": "{U}",
+			"type": "Sorcery",
+			"collector_number": "43",
+			"image_uris": {
+				"en": "https://provocativemtg.github.io/sets/VWP-files/img/58.png"
+			}
+		},
+		{
+			"name": "Explore the Wreckage",
+			"rarity": "common",
+			"mana_cost": "{2}{R}",
+			"type": "Instant",
+			"collector_number": "101",
+			"image_uris": {
+				"en": "https://provocativemtg.github.io/sets/VWP-files/img/59.png"
+			}
+		},
+		{
+			"name": "Debaser Envoy",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{U}",
+			"type": "Creature — Merfolk Horror",
+			"collector_number": "33",
+			"image_uris": {
+				"en": "https://provocativemtg.github.io/sets/VWP-files/img/60.png"
+			}
+		},
+		{
+			"name": "Wailing Terror",
+			"rarity": "common",
+			"mana_cost": "{4}{G}",
+			"type": "Creature — Kraken",
+			"collector_number": "145",
+			"image_uris": {
+				"en": "https://provocativemtg.github.io/sets/VWP-files/img/61.png"
+			}
+		},
+		{
+			"name": "Leviathan's Approach",
+			"rarity": "common",
+			"mana_cost": "{2}{G}",
+			"type": "Sorcery",
+			"collector_number": "127",
+			"image_uris": {
+				"en": "https://provocativemtg.github.io/sets/VWP-files/img/62.png"
+			}
+		},
+		{
+			"name": "Endure Forevermore",
+			"rarity": "common",
+			"mana_cost": "{1}{B}",
+			"type": "Enchantment — Aura",
+			"collector_number": "71",
+			"image_uris": {
+				"en": "https://provocativemtg.github.io/sets/VWP-files/img/63.png"
+			}
+		},
+		{
+			"name": "Minefield Lurker",
+			"rarity": "common",
+			"mana_cost": "{3}{G}",
+			"type": "Creature — Horror",
+			"collector_number": "131",
+			"image_uris": {
+				"en": "https://provocativemtg.github.io/sets/VWP-files/img/64.png"
+			}
+		},
+		{
+			"name": "Man Overboard",
+			"rarity": "common",
+			"mana_cost": "{3}{B}",
+			"type": "Instant",
+			"collector_number": "78",
+			"image_uris": {
+				"en": "https://provocativemtg.github.io/sets/VWP-files/img/65.png"
+			}
+		},
+		{
+			"name": "Old God's Rage",
+			"rarity": "common",
+			"mana_cost": "{U}{U}",
+			"type": "Instant",
+			"collector_number": "50",
+			"image_uris": {
+				"en": "https://provocativemtg.github.io/sets/VWP-files/img/66.png"
+			}
+		},
+		{
+			"name": "Brusque Hauler",
+			"rarity": "common",
+			"mana_cost": "{2}{G}",
+			"type": "Creature — Human Survivor",
+			"collector_number": "117",
+			"image_uris": {
+				"en": "https://provocativemtg.github.io/sets/VWP-files/img/67.png"
+			}
+		},
+		{
+			"name": "Abandoned Helmet",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{W}",
+			"type": "Artifact",
+			"collector_number": "1",
+			"image_uris": {
+				"en": "https://provocativemtg.github.io/sets/VWP-files/img/68.png"
+			}
+		},
+		{
+			"name": "Strummer-in-Mourning",
+			"rarity": "common",
+			"mana_cost": "{R}",
+			"type": "Creature — Merfolk Bard",
+			"collector_number": "114",
+			"image_uris": {
+				"en": "https://provocativemtg.github.io/sets/VWP-files/img/69.png"
+			}
+		},
+		{
+			"name": "Maiden Voyage",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{G}",
+			"type": "Sorcery",
+			"collector_number": "128",
+			"image_uris": {
+				"en": "https://provocativemtg.github.io/sets/VWP-files/img/70.png"
+			}
+		},
+		{
+			"name": "Bloodwater Entity",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{R}",
+			"type": "Creature — Elemental",
+			"collector_number": "93",
+			"image_uris": {
+				"en": "https://provocativemtg.github.io/sets/VWP-files/img/71.png"
+			}
+		},
+		{
+			"name": "Implode",
+			"rarity": "uncommon",
+			"mana_cost": "{R}",
+			"type": "Instant",
+			"collector_number": "102",
+			"image_uris": {
+				"en": "https://provocativemtg.github.io/sets/VWP-files/img/72.png"
+			}
+		},
+		{
+			"name": "Hazardous Minefield",
+			"rarity": "common",
+			"mana_cost": "{1}",
+			"type": "Artifact",
+			"collector_number": "168",
+			"image_uris": {
+				"en": "https://provocativemtg.github.io/sets/VWP-files/img/73.png"
+			}
+		},
+		{
+			"name": "Interspecies Relations",
+			"rarity": "common",
+			"mana_cost": "{U}",
+			"type": "Sorcery",
+			"collector_number": "44",
+			"image_uris": {
+				"en": "https://provocativemtg.github.io/sets/VWP-files/img/74.png"
+			}
+		},
+		{
+			"name": "Corrupted Terror",
+			"rarity": "common",
+			"mana_cost": "{1}{B}",
+			"type": "Creature — Merfolk Horror",
+			"collector_number": "65",
+			"image_uris": {
+				"en": "https://provocativemtg.github.io/sets/VWP-files/img/75.png"
+			}
+		},
+		{
+			"name": "Symbiosis of the Deep",
+			"rarity": "uncommon",
+			"mana_cost": "{3}{U}",
+			"type": "Instant",
+			"collector_number": "55",
+			"image_uris": {
+				"en": "https://provocativemtg.github.io/sets/VWP-files/img/76.png"
+			}
+		},
+		{
+			"name": "Detritus Eel",
+			"rarity": "common",
+			"mana_cost": "{B}",
+			"type": "Creature — Fish",
+			"collector_number": "68",
+			"image_uris": {
+				"en": "https://provocativemtg.github.io/sets/VWP-files/img/77.png"
+			}
+		},
+		{
+			"name": "Kroxan Fleshcarver",
+			"rarity": "common",
+			"mana_cost": "{2}{B}",
+			"type": "Creature — Crab Horror",
+			"collector_number": "75",
+			"image_uris": {
+				"en": "https://provocativemtg.github.io/sets/VWP-files/img/78.png"
+			}
+		},
+		{
+			"name": "Snaggletooth Monstrosity",
+			"rarity": "common",
+			"mana_cost": "{4}{B}",
+			"type": "Creature — Shark Kraken",
+			"collector_number": "86",
+			"image_uris": {
+				"en": "https://provocativemtg.github.io/sets/VWP-files/img/79.png"
+			}
+		},
+		{
+			"name": "Murk Serpent",
+			"rarity": "common",
+			"mana_cost": "{5}{G}{G}",
+			"type": "Creature — Serpent",
+			"collector_number": "132",
+			"image_uris": {
+				"en": "https://provocativemtg.github.io/sets/VWP-files/img/80.png"
+			}
+		},
+		{
+			"name": "Deep Gods' Emissary",
+			"rarity": "common",
+			"mana_cost": "{4}{G}{G}",
+			"type": "Creature — Leviathan",
+			"collector_number": "121",
+			"image_uris": {
+				"en": "https://provocativemtg.github.io/sets/VWP-files/img/81.png"
+			}
+		},
+		{
+			"name": "Fight for Dominance",
+			"rarity": "common",
+			"mana_cost": "{1}{G}",
+			"type": "Instant",
+			"collector_number": "122",
+			"image_uris": {
+				"en": "https://provocativemtg.github.io/sets/VWP-files/img/82.png"
+			}
+		},
+		{
+			"name": "Tidal Harmony",
+			"rarity": "common",
+			"mana_cost": "{G}",
+			"type": "Instant",
+			"collector_number": "141",
+			"image_uris": {
+				"en": "https://provocativemtg.github.io/sets/VWP-files/img/83.png"
+			}
+		},
+		{
+			"name": "Memories Lost to the Waves",
+			"rarity": "common",
+			"mana_cost": "{G}",
+			"type": "Instant",
+			"collector_number": "129",
+			"image_uris": {
+				"en": "https://provocativemtg.github.io/sets/VWP-files/img/84.png"
+			}
+		},
+		{
+			"name": "Dangerous Dive",
+			"rarity": "common",
+			"mana_cost": "{2}{G}",
+			"type": "Sorcery",
+			"collector_number": "120",
+			"image_uris": {
+				"en": "https://provocativemtg.github.io/sets/VWP-files/img/85.png"
+			}
+		},
+		{
+			"name": "Frozen in Ice",
+			"rarity": "common",
+			"mana_cost": "{2}{U}",
+			"type": "Enchantment — Aura",
+			"collector_number": "39",
+			"image_uris": {
+				"en": "https://provocativemtg.github.io/sets/VWP-files/img/86.png"
+			}
+		},
+		{
+			"name": "Sample Collector",
+			"rarity": "common",
+			"mana_cost": "{2}{U}",
+			"type": "Creature — Human Survivor",
+			"collector_number": "52",
+			"image_uris": {
+				"en": "https://provocativemtg.github.io/sets/VWP-files/img/87.png"
+			}
+		},
+		{
+			"name": "Greenshell Scuttler",
+			"rarity": "uncommon",
+			"mana_cost": "{G}",
+			"type": "Creature — Crab",
+			"collector_number": "125",
+			"image_uris": {
+				"en": "https://provocativemtg.github.io/sets/VWP-files/img/88.png"
+			}
+		},
+		{
+			"name": "Hazar Glowcaster",
+			"rarity": "common",
+			"mana_cost": "{2}{U}",
+			"type": "Creature — Merfolk Wizard",
+			"collector_number": "41",
+			"image_uris": {
+				"en": "https://provocativemtg.github.io/sets/VWP-files/img/89.png"
+			}
+		},
+		{
+			"name": "Lurking Danger",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{B}",
+			"type": "Enchantment",
+			"collector_number": "77",
+			"image_uris": {
+				"en": "https://provocativemtg.github.io/sets/VWP-files/img/90.png"
+			}
+		},
+		{
+			"name": "Manta Rider",
+			"rarity": "common",
+			"mana_cost": "{4}{U}",
+			"type": "Creature — Human Survivor",
+			"collector_number": "46",
+			"image_uris": {
+				"en": "https://provocativemtg.github.io/sets/VWP-files/img/91.png"
+			}
+		},
+		{
+			"name": "Glittering Cavecrawler",
+			"rarity": "common",
+			"mana_cost": "{2}{U}",
+			"type": "Creature — Squid",
+			"collector_number": "40",
+			"image_uris": {
+				"en": "https://provocativemtg.github.io/sets/VWP-files/img/92.png"
+			}
+		},
+		{
+			"name": "Depthshaker Titan",
+			"rarity": "common",
+			"mana_cost": "{4}{U}{U}",
+			"type": "Creature — Octopus",
+			"collector_number": "34",
+			"image_uris": {
+				"en": "https://provocativemtg.github.io/sets/VWP-files/img/93.png"
+			}
+		},
+		{
+			"name": "Doomsday Herald",
+			"rarity": "common",
+			"mana_cost": "{1}{U}",
+			"type": "Creature — Fish",
+			"collector_number": "35",
+			"image_uris": {
+				"en": "https://provocativemtg.github.io/sets/VWP-files/img/94.png"
+			}
+		},
+		{
+			"name": "Begin the Voyage",
+			"rarity": "common",
+			"mana_cost": "{4}{U}{U}",
+			"type": "Instant",
+			"collector_number": "30",
+			"image_uris": {
+				"en": "https://provocativemtg.github.io/sets/VWP-files/img/95.png"
+			}
+		},
+		{
+			"name": "Ancient Helm",
+			"rarity": "common",
+			"mana_cost": "{1}{R}",
+			"type": "Artifact — Equipment",
+			"collector_number": "90",
+			"image_uris": {
+				"en": "https://provocativemtg.github.io/sets/VWP-files/img/96.png"
+			}
+		},
+		{
+			"name": "Cut Tether",
+			"rarity": "uncommon",
+			"mana_cost": "{G}",
+			"type": "Instant",
+			"collector_number": "119",
+			"image_uris": {
+				"en": "https://provocativemtg.github.io/sets/VWP-files/img/97.png"
+			}
+		},
+		{
+			"name": "Cleanse Contaminants",
+			"rarity": "uncommon",
+			"mana_cost": "{X}{U}",
+			"type": "Instant",
+			"collector_number": "31",
+			"image_uris": {
+				"en": "https://provocativemtg.github.io/sets/VWP-files/img/98.png"
+			}
+		},
+		{
+			"name": "Seafloor Comber",
+			"rarity": "common",
+			"mana_cost": "{4}{W}",
+			"type": "Artifact — Vehicle",
+			"collector_number": "26",
+			"image_uris": {
+				"en": "https://provocativemtg.github.io/sets/VWP-files/img/99.png"
+			}
+		},
+		{
+			"name": "Doomed Voyager",
+			"rarity": "common",
+			"mana_cost": "{1}{W}",
+			"type": "Creature — Human Survivor",
+			"collector_number": "4",
+			"image_uris": {
+				"en": "https://provocativemtg.github.io/sets/VWP-files/img/100.png"
+			}
+		},
+		{
+			"name": "Lady of Jellyfish",
+			"rarity": "common",
+			"mana_cost": "{2}{W}",
+			"type": "Creature — Jellyfish Spirit",
+			"collector_number": "14",
+			"image_uris": {
+				"en": "https://provocativemtg.github.io/sets/VWP-files/img/101.png"
+			}
+		},
+		{
+			"name": "Lantern Bearer",
+			"rarity": "common",
+			"mana_cost": "{3}{W}",
+			"type": "Creature — Human Survivor",
+			"collector_number": "15",
+			"image_uris": {
+				"en": "https://provocativemtg.github.io/sets/VWP-files/img/102.png"
+			}
+		},
+		{
+			"name": "Royal Spearguard",
+			"rarity": "common",
+			"mana_cost": "{3}{W}",
+			"type": "Creature — Merfolk Warrior",
+			"collector_number": "25",
+			"image_uris": {
+				"en": "https://provocativemtg.github.io/sets/VWP-files/img/103.png"
+			}
+		},
+		{
+			"name": "Stranded Bell",
+			"rarity": "common",
+			"mana_cost": "{2}{W}",
+			"type": "Artifact",
+			"collector_number": "28",
+			"image_uris": {
+				"en": "https://provocativemtg.github.io/sets/VWP-files/img/104.png"
+			}
+		},
+		{
+			"name": "Hull Revenant",
+			"rarity": "common",
+			"mana_cost": "{6}",
+			"type": "Artifact Creature — Spirit",
+			"collector_number": "169",
+			"image_uris": {
+				"en": "https://provocativemtg.github.io/sets/VWP-files/img/105.png"
+			}
+		},
+		{
+			"name": "Last Embrace",
+			"rarity": "common",
+			"mana_cost": "{W}",
+			"type": "Instant",
+			"collector_number": "16",
+			"image_uris": {
+				"en": "https://provocativemtg.github.io/sets/VWP-files/img/106.png"
+			}
+		},
+		{
+			"name": "Selfless Rescue",
+			"rarity": "common",
+			"mana_cost": "{1}{W}",
+			"type": "Sorcery",
+			"collector_number": "27",
+			"image_uris": {
+				"en": "https://provocativemtg.github.io/sets/VWP-files/img/107.png"
+			}
+		},
+		{
+			"name": "Royal Decree",
+			"rarity": "common",
+			"mana_cost": "{1}{W}",
+			"type": "Instant",
+			"collector_number": "24",
+			"image_uris": {
+				"en": "https://provocativemtg.github.io/sets/VWP-files/img/108.png"
+			}
+		},
+		{
+			"name": "Old World Automaton",
+			"rarity": "common",
+			"mana_cost": "{2}{R}",
+			"type": "Artifact Creature — Construct Soldier",
+			"collector_number": "106",
+			"image_uris": {
+				"en": "https://provocativemtg.github.io/sets/VWP-files/img/109.png"
+			}
+		},
+		{
+			"name": "Abyssal Invader",
+			"rarity": "common",
+			"mana_cost": "{1}{R}",
+			"type": "Creature — Human Survivor",
+			"collector_number": "88",
+			"image_uris": {
+				"en": "https://provocativemtg.github.io/sets/VWP-files/img/110.png"
+			}
+		},
+		{
+			"name": "Bronzeplate Intruder",
+			"rarity": "common",
+			"mana_cost": "{2}{R}",
+			"type": "Creature — Human Survivor",
+			"collector_number": "95",
+			"image_uris": {
+				"en": "https://provocativemtg.github.io/sets/VWP-files/img/111.png"
+			}
+		},
+		{
+			"name": "Colossal Snapjaw",
+			"rarity": "common",
+			"mana_cost": "{4}{R}{R}",
+			"type": "Creature — Leviathan",
+			"collector_number": "98",
+			"image_uris": {
+				"en": "https://provocativemtg.github.io/sets/VWP-files/img/112.png"
+			}
+		},
+		{
+			"name": "Narkron Ascendant",
+			"rarity": "common",
+			"mana_cost": "{4}{R}",
+			"type": "Creature — Merfolk Wizard",
+			"collector_number": "105",
+			"image_uris": {
+				"en": "https://provocativemtg.github.io/sets/VWP-files/img/113.png"
+			}
+		},
+		{
+			"name": "Last Thing You See",
+			"rarity": "common",
+			"mana_cost": "{2}{R}",
+			"type": "Instant",
+			"collector_number": "103",
+			"image_uris": {
+				"en": "https://provocativemtg.github.io/sets/VWP-files/img/114.png"
+			}
+		},
+		{
+			"name": "Ironblood Submersible",
+			"rarity": "common",
+			"mana_cost": "{3}",
+			"type": "Artifact — Vehicle",
+			"collector_number": "171",
+			"image_uris": {
+				"en": "https://provocativemtg.github.io/sets/VWP-files/img/115.png"
+			}
+		},
+		{
+			"name": "Wandering Simulacrum",
+			"rarity": "common",
+			"mana_cost": "{2}",
+			"type": "Artifact Creature — Construct",
+			"collector_number": "176",
+			"image_uris": {
+				"en": "https://provocativemtg.github.io/sets/VWP-files/img/116.png"
+			}
+		},
+		{
+			"name": "Persistent Voyager",
+			"rarity": "uncommon",
+			"mana_cost": "{B}{G}",
+			"type": "Creature — Zombie",
+			"collector_number": "159",
+			"image_uris": {
+				"en": "https://provocativemtg.github.io/sets/VWP-files/img/117.png"
+			}
+		},
+		{
+			"name": "Mind-Fractured General",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{U}",
+			"type": "Creature — Human Officer",
+			"collector_number": "48",
+			"image_uris": {
+				"en": "https://provocativemtg.github.io/sets/VWP-files/img/118.png"
+			}
+		},
+		{
+			"name": "Mimic Serpent",
+			"rarity": "uncommon",
+			"mana_cost": "{6}{R}{G}",
+			"type": "Creature — Serpent Shapeshifter",
+			"collector_number": "157",
+			"image_uris": {
+				"en": "https://provocativemtg.github.io/sets/VWP-files/img/119.png"
+			}
+		},
+		{
+			"name": "Coral Snapper",
+			"rarity": "uncommon",
+			"mana_cost": "{R}",
+			"type": "Creature — Lizard Fish",
+			"collector_number": "99",
+			"image_uris": {
+				"en": "https://provocativemtg.github.io/sets/VWP-files/img/120.png"
+			}
+		},
+		{
+			"name": "Pearlsteel Nautiloid",
+			"rarity": "uncommon",
+			"mana_cost": "{3}{R}",
+			"type": "Artifact — Vehicle",
+			"collector_number": "107",
+			"image_uris": {
+				"en": "https://provocativemtg.github.io/sets/VWP-files/img/121.png"
+			}
+		},
+		{
+			"name": "Ironblood Marshals",
+			"rarity": "uncommon",
+			"mana_cost": "{3}{W}{W}",
+			"type": "Creature — Human Survivor",
+			"collector_number": "13",
+			"image_uris": {
+				"en": "https://provocativemtg.github.io/sets/VWP-files/img/122.png"
+			}
+		},
+		{
+			"name": "Chitinous Chitterer",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{R}",
+			"type": "Creature — Crab Horror",
+			"collector_number": "97",
+			"image_uris": {
+				"en": "https://provocativemtg.github.io/sets/VWP-files/img/123.png"
+			}
+		},
+		{
+			"name": "Snared into Doom",
+			"rarity": "uncommon",
+			"mana_cost": "{3}{G}{G}",
+			"type": "Enchantment",
+			"collector_number": "138",
+			"image_uris": {
+				"en": "https://provocativemtg.github.io/sets/VWP-files/img/124.png"
+			}
+		},
+		{
+			"name": "Colossus Submersible",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{U}",
+			"type": "Artifact — Vehicle",
+			"collector_number": "32",
+			"image_uris": {
+				"en": "https://provocativemtg.github.io/sets/VWP-files/img/125.png"
+			}
+		},
+		{
+			"name": "Return and Refuel",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{W}",
+			"type": "Sorcery",
+			"collector_number": "23",
+			"image_uris": {
+				"en": "https://provocativemtg.github.io/sets/VWP-files/img/126.png"
+			}
+		},
+		{
+			"name": "Fury of the Deep",
+			"rarity": "uncommon",
+			"mana_cost": "{5}{G}{G}{G}",
+			"type": "Creature — Octopus",
+			"collector_number": "124",
+			"image_uris": {
+				"en": "https://provocativemtg.github.io/sets/VWP-files/img/127.png"
+			}
+		},
+		{
+			"name": "Frontier Diver",
+			"rarity": "uncommon",
+			"mana_cost": "{U}{R}",
+			"type": "Creature — Human Warlock Survivor",
+			"collector_number": "154",
+			"image_uris": {
+				"en": "https://provocativemtg.github.io/sets/VWP-files/img/128.png"
+			}
+		},
+		{
+			"name": "Far-Seeking Angler",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{W}",
+			"type": "Creature — Merfolk Scout",
+			"collector_number": "7",
+			"image_uris": {
+				"en": "https://provocativemtg.github.io/sets/VWP-files/img/129.png"
+			}
+		},
+		{
+			"name": "Bronzeforge Brigade",
+			"rarity": "uncommon",
+			"mana_cost": "{4}{R}",
+			"type": "Creature — Human Survivor",
+			"collector_number": "94",
+			"image_uris": {
+				"en": "https://provocativemtg.github.io/sets/VWP-files/img/130.png"
+			}
+		},
+		{
+			"name": "See Too Much",
+			"rarity": "uncommon",
+			"mana_cost": "{U}{B}",
+			"type": "Sorcery",
+			"collector_number": "162",
+			"image_uris": {
+				"en": "https://provocativemtg.github.io/sets/VWP-files/img/131.png"
+			}
+		},
+		{
+			"name": "Freeport Illuminator",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{U}",
+			"type": "Creature — Human Survivor",
+			"collector_number": "38",
+			"image_uris": {
+				"en": "https://provocativemtg.github.io/sets/VWP-files/img/132.png"
+			}
+		},
+		{
+			"name": "Piercer of the Murk",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{R}",
+			"type": "Creature — Human Survivor",
+			"collector_number": "108",
+			"image_uris": {
+				"en": "https://provocativemtg.github.io/sets/VWP-files/img/133.png"
+			}
+		},
+		{
+			"name": "Agent of Varus",
+			"rarity": "uncommon",
+			"mana_cost": "{3}{B}",
+			"type": "Creature — Human Survivor Mercenary",
+			"collector_number": "59",
+			"image_uris": {
+				"en": "https://provocativemtg.github.io/sets/VWP-files/img/134.png"
+			}
+		},
+		{
+			"name": "Haunted Wreckpicker",
+			"rarity": "uncommon",
+			"mana_cost": "{W}",
+			"type": "Creature — Human Survivor",
+			"collector_number": "11",
+			"image_uris": {
+				"en": "https://provocativemtg.github.io/sets/VWP-files/img/135.png"
+			}
+		},
+		{
+			"name": "Human Survivor",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Token Creature — Human Survivor",
+			"collector_number": "1",
+			"image_uris": {
+				"en": "https://provocativemtg.github.io/sets/VWP-files/img/136.png"
+			}
+		},
+		{
+			"name": "Flare of Hope",
+			"rarity": "uncommon",
+			"mana_cost": "{3}{G}",
+			"type": "Sorcery",
+			"collector_number": "123",
+			"image_uris": {
+				"en": "https://provocativemtg.github.io/sets/VWP-files/img/137.png"
+			}
+		},
+		{
+			"name": "Brigade Lieutenant",
+			"rarity": "uncommon",
+			"mana_cost": "{3}{W}{U}",
+			"type": "Creature — Human Survivor",
+			"collector_number": "149",
+			"image_uris": {
+				"en": "https://provocativemtg.github.io/sets/VWP-files/img/138.png"
+			}
+		},
+		{
+			"name": "Rig Raptor",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{B}",
+			"type": "Creature — Bird Horror",
+			"collector_number": "83",
+			"image_uris": {
+				"en": "https://provocativemtg.github.io/sets/VWP-files/img/139.png"
+			}
+		},
+		{
+			"name": "Fish Food",
+			"rarity": "uncommon",
+			"mana_cost": "{4}{B}{B}",
+			"type": "Instant",
+			"collector_number": "73",
+			"image_uris": {
+				"en": "https://provocativemtg.github.io/sets/VWP-files/img/140.png"
+			}
+		},
+		{
+			"name": "Hullpiercer Leech",
+			"rarity": "uncommon",
+			"mana_cost": "{5}{U}{U}",
+			"type": "Creature — Kraken",
+			"collector_number": "42",
+			"image_uris": {
+				"en": "https://provocativemtg.github.io/sets/VWP-files/img/141.png"
+			}
+		},
+		{
+			"name": "Bloodrush",
+			"rarity": "uncommon",
+			"mana_cost": "{R}",
+			"type": "Instant",
+			"collector_number": "92",
+			"image_uris": {
+				"en": "https://provocativemtg.github.io/sets/VWP-files/img/142.png"
+			}
+		},
+		{
+			"name": "Unstable Facility",
+			"rarity": "uncommon",
+			"mana_cost": "{1}",
+			"type": "Artifact",
+			"collector_number": "175",
+			"image_uris": {
+				"en": "https://provocativemtg.github.io/sets/VWP-files/img/143.png"
+			}
+		},
+		{
+			"name": "Electrifying Husk",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{B}{B}",
+			"type": "Creature — Zombie Survivor",
+			"collector_number": "69",
+			"image_uris": {
+				"en": "https://provocativemtg.github.io/sets/VWP-files/img/144.png"
+			}
+		},
+		{
+			"name": "Institute Assistant",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{W}{W}",
+			"type": "Artifact Creature — Construct",
+			"collector_number": "12",
+			"image_uris": {
+				"en": "https://provocativemtg.github.io/sets/VWP-files/img/145.png"
+			}
+		},
+		{
+			"name": "Reanimated Wreck",
+			"rarity": "uncommon",
+			"mana_cost": "{6}{W}{W}",
+			"type": "Artifact Creature — Spirit",
+			"collector_number": "22",
+			"image_uris": {
+				"en": "https://provocativemtg.github.io/sets/VWP-files/img/146.png"
+			}
+		},
+		{
+			"name": "Narkron Spellweaver",
+			"rarity": "uncommon",
+			"mana_cost": "{U}",
+			"type": "Creature — Merfolk Scout",
+			"collector_number": "49",
+			"image_uris": {
+				"en": "https://provocativemtg.github.io/sets/VWP-files/img/147.png"
+			}
+		},
+		{
+			"name": "Narkron Assailant",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{W}{W}",
+			"type": "Creature — Merfolk Warrior",
+			"collector_number": "19",
+			"image_uris": {
+				"en": "https://provocativemtg.github.io/sets/VWP-files/img/148.png"
+			}
+		},
+		{
+			"name": "Fervent Matron",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{W}",
+			"type": "Creature — Merfolk Scout",
+			"collector_number": "8",
+			"image_uris": {
+				"en": "https://provocativemtg.github.io/sets/VWP-files/img/149.png"
+			}
+		},
+		{
+			"name": "Nautiloid Pod",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{W}",
+			"type": "Artifact — Vehicle",
+			"collector_number": "20",
+			"image_uris": {
+				"en": "https://provocativemtg.github.io/sets/VWP-files/img/150.png"
+			}
+		},
+		{
+			"name": "Ensnared by Fate",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{W}",
+			"type": "Instant",
+			"collector_number": "5",
+			"image_uris": {
+				"en": "https://provocativemtg.github.io/sets/VWP-files/img/151.png"
+			}
+		},
+		{
+			"name": "Thick Skin",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{U}",
+			"type": "Enchantment — Aura",
+			"collector_number": "56",
+			"image_uris": {
+				"en": "https://provocativemtg.github.io/sets/VWP-files/img/152.png"
+			}
+		},
+		{
+			"name": "Solace in Hardship",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{U}",
+			"type": "Instant",
+			"collector_number": "54",
+			"image_uris": {
+				"en": "https://provocativemtg.github.io/sets/VWP-files/img/153.png"
+			}
+		},
+		{
+			"name": "Lay Claim",
+			"rarity": "uncommon",
+			"mana_cost": "{5}{U}{U}",
+			"type": "Enchantment — Aura",
+			"collector_number": "45",
+			"image_uris": {
+				"en": "https://provocativemtg.github.io/sets/VWP-files/img/154.png"
+			}
+		},
+		{
+			"name": "Twinblade Snoutfish",
+			"rarity": "uncommon",
+			"mana_cost": "{4}{U}",
+			"type": "Creature — Fish",
+			"collector_number": "57",
+			"image_uris": {
+				"en": "https://provocativemtg.github.io/sets/VWP-files/img/155.png"
+			}
+		},
+		{
+			"name": "Eyes in the Pattern",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{U}{U}",
+			"type": "Instant",
+			"collector_number": "37",
+			"image_uris": {
+				"en": "https://provocativemtg.github.io/sets/VWP-files/img/156.png"
+			}
+		},
+		{
+			"name": "Pearl Gatherer",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{B}",
+			"type": "Creature — Octopus Shapeshifter",
+			"collector_number": "80",
+			"image_uris": {
+				"en": "https://provocativemtg.github.io/sets/VWP-files/img/157.png"
+			}
+		},
+		{
+			"name": "Blighted Leviathan",
+			"rarity": "uncommon",
+			"mana_cost": "{5}{B}{B}",
+			"type": "Creature — Zombie Leviathan",
+			"collector_number": "63",
+			"image_uris": {
+				"en": "https://provocativemtg.github.io/sets/VWP-files/img/158.png"
+			}
+		},
+		{
+			"name": "Current of the Damned",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{B}",
+			"type": "Enchantment",
+			"collector_number": "67",
+			"image_uris": {
+				"en": "https://provocativemtg.github.io/sets/VWP-files/img/159.png"
+			}
+		},
+		{
+			"name": "Verdris's Angler",
+			"rarity": "uncommon",
+			"mana_cost": "{4}{B}",
+			"type": "Creature — Merfolk Warlock",
+			"collector_number": "87",
+			"image_uris": {
+				"en": "https://provocativemtg.github.io/sets/VWP-files/img/160.png"
+			}
+		},
+		{
+			"name": "Shark Attack",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{R}",
+			"type": "Instant",
+			"collector_number": "111",
+			"image_uris": {
+				"en": "https://provocativemtg.github.io/sets/VWP-files/img/161.png"
+			}
+		},
+		{
+			"name": "Ancient Trident",
+			"rarity": "uncommon",
+			"mana_cost": "{4}",
+			"type": "Artifact — Equipment",
+			"collector_number": "166",
+			"image_uris": {
+				"en": "https://provocativemtg.github.io/sets/VWP-files/img/162.png"
+			}
+		},
+		{
+			"name": "Haunted Armor",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{W}",
+			"type": "Artifact — Equipment",
+			"collector_number": "10",
+			"image_uris": {
+				"en": "https://provocativemtg.github.io/sets/VWP-files/img/163.png"
+			}
+		},
+		{
+			"name": "Summoned Terror",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{R}{R}",
+			"type": "Creature — Shark Zombie Horror",
+			"collector_number": "115",
+			"image_uris": {
+				"en": "https://provocativemtg.github.io/sets/VWP-files/img/164.png"
+			}
+		},
+		{
+			"name": "Adventurous Impulse",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{R}",
+			"type": "Enchantment",
+			"collector_number": "89",
+			"image_uris": {
+				"en": "https://provocativemtg.github.io/sets/VWP-files/img/165.png"
+			}
+		},
+		{
+			"name": "Chaotic Rebirth",
+			"rarity": "uncommon",
+			"mana_cost": "{4}{R}",
+			"type": "Instant",
+			"collector_number": "96",
+			"image_uris": {
+				"en": "https://provocativemtg.github.io/sets/VWP-files/img/166.png"
+			}
+		},
+		{
+			"name": "Lethal Takeover",
+			"rarity": "uncommon",
+			"mana_cost": "{X}{R}",
+			"type": "Instant",
+			"collector_number": "104",
+			"image_uris": {
+				"en": "https://provocativemtg.github.io/sets/VWP-files/img/167.png"
+			}
+		},
+		{
+			"name": "Snaggletooth Snapper",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{G}",
+			"type": "Creature — Fish",
+			"collector_number": "137",
+			"image_uris": {
+				"en": "https://provocativemtg.github.io/sets/VWP-files/img/168.png"
+			}
+		},
+		{
+			"name": "Stillwater Traveler",
+			"rarity": "uncommon",
+			"mana_cost": "{4}{G}{G}",
+			"type": "Creature — Whale",
+			"collector_number": "139",
+			"image_uris": {
+				"en": "https://provocativemtg.github.io/sets/VWP-files/img/169.png"
+			}
+		},
+		{
+			"name": "Coral Golem",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{G}",
+			"type": "Creature — Golem",
+			"collector_number": "118",
+			"image_uris": {
+				"en": "https://provocativemtg.github.io/sets/VWP-files/img/170.png"
+			}
+		},
+		{
+			"name": "Migration Home",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{G}",
+			"type": "Sorcery",
+			"collector_number": "130",
+			"image_uris": {
+				"en": "https://provocativemtg.github.io/sets/VWP-files/img/171.png"
+			}
+		},
+		{
+			"name": "Institute Construct",
+			"rarity": "uncommon",
+			"mana_cost": "{5}",
+			"type": "Artifact Creature — Fish Construct",
+			"collector_number": "170",
+			"image_uris": {
+				"en": "https://provocativemtg.github.io/sets/VWP-files/img/172.png"
+			}
+		},
+		{
+			"name": "Zhong's Battleship",
+			"rarity": "uncommon",
+			"mana_cost": "{3}",
+			"type": "Artifact — Vehicle",
+			"collector_number": "177",
+			"image_uris": {
+				"en": "https://provocativemtg.github.io/sets/VWP-files/img/173.png"
+			}
+		},
+		{
+			"name": "Repurposed Rig",
+			"rarity": "uncommon",
+			"mana_cost": "{4}{R}{W}",
+			"type": "Artifact",
+			"collector_number": "160",
+			"image_uris": {
+				"en": "https://provocativemtg.github.io/sets/VWP-files/img/174.png"
+			}
+		},
+		{
+			"name": "Violent Struggle",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{B}{R}",
+			"type": "Instant",
+			"collector_number": "164",
+			"image_uris": {
+				"en": "https://provocativemtg.github.io/sets/VWP-files/img/175.png"
+			}
+		},
+		{
+			"name": "Edenic Discovery",
+			"rarity": "uncommon",
+			"mana_cost": "{G}{W}",
+			"type": "Sorcery",
+			"collector_number": "152",
+			"image_uris": {
+				"en": "https://provocativemtg.github.io/sets/VWP-files/img/176.png"
+			}
+		},
+		{
+			"name": "Benthic Revelation",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{U}{R}",
+			"type": "Instant",
+			"collector_number": "148",
+			"image_uris": {
+				"en": "https://provocativemtg.github.io/sets/VWP-files/img/177.png"
+			}
+		}
+	]
+
+[rare(1)]
+[uncommon(3)]
+	4 Condemned Innocence
+	4 Bell of the Condemned
+	4 King of the Currents
+	4 Kelp Revenant
+	4 Mistress of Pain
+	4 Encrusted Darkweaver
+	4 Narkron Monarch
+	4 Ascend Drenched in Blood
+	4 Surface Trading
+	4 Last Voyage
+	4 Resonating Buoy
+	4 False Lure
+	4 Yearling Shepherd
+	4 Eldritch Pactmaker
+	4 Conqueror of Fathoms
+	4 Sanctum Matron
+	4 Tyrant of the Coral Crags
+	4 Angler of Souls
+	4 Deep Sea Trawler
+	4 Translucent Guardian
+	4 Leviathan Egg
+	4 Corpse Puppet
+	4 Beckoning Memory
+	4 Freeport Steelcutter
+	4 Expert Explorers
+	4 Incursion
+	4 Debaser Envoy
+	4 Abandoned Helmet
+	4 Maiden Voyage
+	4 Bloodwater Entity
+	4 Implode
+	4 Symbiosis of the Deep
+	4 Greenshell Scuttler
+	4 Lurking Danger
+	4 Cut Tether
+	4 Cleanse Contaminants
+	4 Persistent Voyager
+	4 Mind-Fractured General
+	4 Mimic Serpent
+	4 Coral Snapper
+	4 Pearlsteel Nautiloid
+	4 Ironblood Marshals
+	4 Chitinous Chitterer
+	4 Snared into Doom
+	4 Colossus Submersible
+	4 Return and Refuel
+	4 Fury of the Deep
+	4 Frontier Diver
+	4 Far-Seeking Angler
+	4 Bronzeforge Brigade
+	4 See Too Much
+	4 Freeport Illuminator
+	4 Piercer of the Murk
+	4 Agent of Varus
+	4 Haunted Wreckpicker
+	4 Flare of Hope
+	4 Brigade Lieutenant
+	4 Rig Raptor
+	4 Fish Food
+	4 Hullpiercer Leech
+	4 Bloodrush
+	4 Unstable Facility
+	4 Electrifying Husk
+	4 Institute Assistant
+	4 Reanimated Wreck
+	4 Narkron Spellweaver
+	4 Narkron Assailant
+	4 Fervent Matron
+	4 Nautiloid Pod
+	4 Ensnared by Fate
+	4 Thick Skin
+	4 Solace in Hardship
+	4 Lay Claim
+	4 Twinblade Snoutfish
+	4 Eyes in the Pattern
+	4 Pearl Gatherer
+	4 Blighted Leviathan
+	4 Current of the Damned
+	4 Verdris's Angler
+	4 Shark Attack
+	4 Ancient Trident
+	4 Haunted Armor
+	4 Summoned Terror
+	4 Adventurous Impulse
+	4 Chaotic Rebirth
+	4 Lethal Takeover
+	4 Snaggletooth Snapper
+	4 Stillwater Traveler
+	4 Coral Golem
+	4 Migration Home
+	4 Institute Construct
+	4 Zhong's Battleship
+	4 Repurposed Rig
+	4 Violent Struggle
+	4 Edenic Discovery
+	4 Benthic Revelation
+[common(6)]
+	8 Puckering Scavenger
+	8 Shipyard Predator
+	8 Reef Emissary
+	8 Size Disparity
+	8 Black Communion
+	8 Lonely Wanderer
+	8 Augur of Agonies
+	8 Merfolk Siltsifter
+	8 Bleached Stalker
+	8 Blood Trench Horror
+	8 Stand in Defiance
+	8 Undead Ironblood
+	8 One with the School
+	8 Nettle Shepherd
+	8 Twinjaw Stalker
+	8 Segmented Chelicerate
+	8 Drown in the Dark
+	8 Sandswept Hermit
+	8 Prophetic Prism
+	8 Under Threat
+	8 Inkshrouded Cetacean
+	8 Salvager Deployment
+	8 Pressurized Divesuit
+	8 Pearlsteel Explorer
+	8 Crewmate's Sabotage
+	8 Possessive Caress
+	8 Sentimental Keepsake
+	8 Seize Upon
+	8 Escorted Diver
+	8 Teluir Clutchtender
+	8 Pursued Survivor
+	8 To Battle Stations
+	8 Lost Recruit
+	8 Explore the Wreckage
+	8 Wailing Terror
+	8 Leviathan's Approach
+	8 Endure Forevermore
+	8 Minefield Lurker
+	8 Man Overboard
+	8 Old God's Rage
+	8 Brusque Hauler
+	8 Strummer-in-Mourning
+	8 Hazardous Minefield
+	8 Interspecies Relations
+	8 Corrupted Terror
+	8 Detritus Eel
+	8 Kroxan Fleshcarver
+	8 Snaggletooth Monstrosity
+	8 Murk Serpent
+	8 Deep Gods' Emissary
+	8 Fight for Dominance
+	8 Tidal Harmony
+	8 Memories Lost to the Waves
+	8 Dangerous Dive
+	8 Frozen in Ice
+	8 Sample Collector
+	8 Hazar Glowcaster
+	8 Manta Rider
+	8 Glittering Cavecrawler
+	8 Depthshaker Titan
+	8 Doomsday Herald
+	8 Begin the Voyage
+	8 Ancient Helm
+	8 Seafloor Comber
+	8 Doomed Voyager
+	8 Lady of Jellyfish
+	8 Lantern Bearer
+	8 Royal Spearguard
+	8 Stranded Bell
+	8 Hull Revenant
+	8 Last Embrace
+	8 Selfless Rescue
+	8 Royal Decree
+	8 Old World Automaton
+	8 Abyssal Invader
+	8 Bronzeplate Intruder
+	8 Colossal Snapjaw
+	8 Narkron Ascendant
+	8 Last Thing You See
+	8 Ironblood Submersible
+	8 Wandering Simulacrum
+[common | masterpiece(1)]
+	8 Puckering Scavenger
+	8 Shipyard Predator
+	8 Reef Emissary
+	8 Size Disparity
+	8 Black Communion
+	8 Lonely Wanderer
+	8 Augur of Agonies
+	8 Merfolk Siltsifter
+	8 Bleached Stalker
+	8 Blood Trench Horror
+	8 Stand in Defiance
+	8 Undead Ironblood
+	8 One with the School
+	8 Nettle Shepherd
+	8 Twinjaw Stalker
+	8 Segmented Chelicerate
+	8 Drown in the Dark
+	8 Sandswept Hermit
+	8 Prophetic Prism
+	8 Under Threat
+	8 Inkshrouded Cetacean
+	8 Salvager Deployment
+	8 Pressurized Divesuit
+	8 Pearlsteel Explorer
+	8 Crewmate's Sabotage
+	8 Possessive Caress
+	8 Sentimental Keepsake
+	8 Seize Upon
+	8 Escorted Diver
+	8 Teluir Clutchtender
+	8 Pursued Survivor
+	8 To Battle Stations
+	8 Lost Recruit
+	8 Explore the Wreckage
+	8 Wailing Terror
+	8 Leviathan's Approach
+	8 Endure Forevermore
+	8 Minefield Lurker
+	8 Man Overboard
+	8 Old God's Rage
+	8 Brusque Hauler
+	8 Strummer-in-Mourning
+	8 Hazardous Minefield
+	8 Interspecies Relations
+	8 Corrupted Terror
+	8 Detritus Eel
+	8 Kroxan Fleshcarver
+	8 Snaggletooth Monstrosity
+	8 Murk Serpent
+	8 Deep Gods' Emissary
+	8 Fight for Dominance
+	8 Tidal Harmony
+	8 Memories Lost to the Waves
+	8 Dangerous Dive
+	8 Frozen in Ice
+	8 Sample Collector
+	8 Hazar Glowcaster
+	8 Manta Rider
+	8 Glittering Cavecrawler
+	8 Depthshaker Titan
+	8 Doomsday Herald
+	8 Begin the Voyage
+	8 Ancient Helm
+	8 Seafloor Comber
+	8 Doomed Voyager
+	8 Lady of Jellyfish
+	8 Lantern Bearer
+	8 Royal Spearguard
+	8 Stranded Bell
+	8 Hull Revenant
+	8 Last Embrace
+	8 Selfless Rescue
+	8 Royal Decree
+	8 Old World Automaton
+	8 Abyssal Invader
+	8 Bronzeplate Intruder
+	8 Colossal Snapjaw
+	8 Narkron Ascendant
+	8 Last Thing You See
+	8 Ironblood Submersible
+	8 Wandering Simulacrum
+[foil(1)]
+	6 Condemned Innocence
+	6 Bell of the Condemned
+	12 Puckering Scavenger
+	12 Shipyard Predator
+	6 King of the Currents
+	12 Reef Emissary
+	12 Size Disparity
+	12 Black Communion
+	12 Lonely Wanderer
+	12 Augur of Agonies
+	12 Merfolk Siltsifter
+	12 Bleached Stalker
+	12 Blood Trench Horror
+	12 Stand in Defiance
+	12 Undead Ironblood
+	6 Kelp Revenant
+	12 One with the School
+	6 Mistress of Pain
+	6 Encrusted Darkweaver
+	6 Narkron Monarch
+	6 Ascend Drenched in Blood
+	12 Nettle Shepherd
+	12 Twinjaw Stalker
+	6 Surface Trading
+	12 Segmented Chelicerate
+	6 Last Voyage
+	12 Drown in the Dark
+	12 Sandswept Hermit
+	6 Resonating Buoy
+	12 Prophetic Prism
+	12 Under Threat
+	6 False Lure
+	12 Inkshrouded Cetacean
+	6 Yearling Shepherd
+	6 Eldritch Pactmaker
+	6 Conqueror of Fathoms
+	6 Sanctum Matron
+	6 Tyrant of the Coral Crags
+	6 Angler of Souls
+	6 Deep Sea Trawler
+	12 Salvager Deployment
+	6 Translucent Guardian
+	6 Leviathan Egg
+	12 Pressurized Divesuit
+	12 Pearlsteel Explorer
+	6 Corpse Puppet
+	12 Crewmate's Sabotage
+	6 Beckoning Memory
+	12 Possessive Caress
+	12 Sentimental Keepsake
+	12 Seize Upon
+	12 Escorted Diver
+	6 Freeport Steelcutter
+	12 Teluir Clutchtender
+	12 Pursued Survivor
+	12 To Battle Stations
+	6 Expert Explorers
+	12 Lost Recruit
+	6 Incursion
+	12 Explore the Wreckage
+	6 Debaser Envoy
+	12 Wailing Terror
+	12 Leviathan's Approach
+	12 Endure Forevermore
+	12 Minefield Lurker
+	12 Man Overboard
+	12 Old God's Rage
+	12 Brusque Hauler
+	6 Abandoned Helmet
+	12 Strummer-in-Mourning
+	6 Maiden Voyage
+	6 Bloodwater Entity
+	6 Implode
+	12 Hazardous Minefield
+	12 Interspecies Relations
+	12 Corrupted Terror
+	6 Symbiosis of the Deep
+	12 Detritus Eel
+	12 Kroxan Fleshcarver
+	12 Snaggletooth Monstrosity
+	12 Murk Serpent
+	12 Deep Gods' Emissary
+	12 Fight for Dominance
+	12 Tidal Harmony
+	12 Memories Lost to the Waves
+	12 Dangerous Dive
+	12 Frozen in Ice
+	12 Sample Collector
+	6 Greenshell Scuttler
+	12 Hazar Glowcaster
+	6 Lurking Danger
+	12 Manta Rider
+	12 Glittering Cavecrawler
+	12 Depthshaker Titan
+	12 Doomsday Herald
+	12 Begin the Voyage
+	12 Ancient Helm
+	6 Cut Tether
+	6 Cleanse Contaminants
+	12 Seafloor Comber
+	12 Doomed Voyager
+	12 Lady of Jellyfish
+	12 Lantern Bearer
+	12 Royal Spearguard
+	12 Stranded Bell
+	12 Hull Revenant
+	12 Last Embrace
+	12 Selfless Rescue
+	12 Royal Decree
+	12 Old World Automaton
+	12 Abyssal Invader
+	12 Bronzeplate Intruder
+	12 Colossal Snapjaw
+	12 Narkron Ascendant
+	12 Last Thing You See
+	12 Ironblood Submersible
+	12 Wandering Simulacrum
+	6 Persistent Voyager
+	6 Mind-Fractured General
+	6 Mimic Serpent
+	6 Coral Snapper
+	6 Pearlsteel Nautiloid
+	6 Ironblood Marshals
+	6 Chitinous Chitterer
+	6 Snared into Doom
+	6 Colossus Submersible
+	6 Return and Refuel
+	6 Fury of the Deep
+	6 Frontier Diver
+	6 Far-Seeking Angler
+	6 Bronzeforge Brigade
+	6 See Too Much
+	6 Freeport Illuminator
+	6 Piercer of the Murk
+	6 Agent of Varus
+	6 Haunted Wreckpicker
+	6 Flare of Hope
+	6 Brigade Lieutenant
+	6 Rig Raptor
+	6 Fish Food
+	6 Hullpiercer Leech
+	6 Bloodrush
+	6 Unstable Facility
+	6 Electrifying Husk
+	6 Institute Assistant
+	6 Reanimated Wreck
+	6 Narkron Spellweaver
+	6 Narkron Assailant
+	6 Fervent Matron
+	6 Nautiloid Pod
+	6 Ensnared by Fate
+	6 Thick Skin
+	6 Solace in Hardship
+	6 Lay Claim
+	6 Twinblade Snoutfish
+	6 Eyes in the Pattern
+	6 Pearl Gatherer
+	6 Blighted Leviathan
+	6 Current of the Damned
+	6 Verdris's Angler
+	6 Shark Attack
+	6 Ancient Trident
+	6 Haunted Armor
+	6 Summoned Terror
+	6 Adventurous Impulse
+	6 Chaotic Rebirth
+	6 Lethal Takeover
+	6 Snaggletooth Snapper
+	6 Stillwater Traveler
+	6 Coral Golem
+	6 Migration Home
+	6 Institute Construct
+	6 Zhong's Battleship
+	6 Repurposed Rig
+	6 Violent Struggle
+	6 Edenic Discovery
+	6 Benthic Revelation
+[wildcard(1)]
+	15 Condemned Innocence
+	15 Bell of the Condemned
+	6 Puckering Scavenger
+	6 Shipyard Predator
+	15 King of the Currents
+	6 Reef Emissary
+	6 Size Disparity
+	6 Black Communion
+	6 Lonely Wanderer
+	6 Augur of Agonies
+	6 Merfolk Siltsifter
+	6 Bleached Stalker
+	6 Blood Trench Horror
+	6 Stand in Defiance
+	6 Undead Ironblood
+	15 Kelp Revenant
+	6 One with the School
+	15 Mistress of Pain
+	15 Encrusted Darkweaver
+	15 Narkron Monarch
+	15 Ascend Drenched in Blood
+	6 Nettle Shepherd
+	6 Twinjaw Stalker
+	15 Surface Trading
+	6 Segmented Chelicerate
+	15 Last Voyage
+	6 Drown in the Dark
+	6 Sandswept Hermit
+	15 Resonating Buoy
+	6 Prophetic Prism
+	6 Under Threat
+	15 False Lure
+	6 Inkshrouded Cetacean
+	15 Yearling Shepherd
+	15 Eldritch Pactmaker
+	15 Conqueror of Fathoms
+	15 Sanctum Matron
+	15 Tyrant of the Coral Crags
+	15 Angler of Souls
+	15 Deep Sea Trawler
+	6 Salvager Deployment
+	15 Translucent Guardian
+	15 Leviathan Egg
+	6 Pressurized Divesuit
+	6 Pearlsteel Explorer
+	15 Corpse Puppet
+	6 Crewmate's Sabotage
+	15 Beckoning Memory
+	6 Possessive Caress
+	6 Sentimental Keepsake
+	6 Seize Upon
+	6 Escorted Diver
+	15 Freeport Steelcutter
+	6 Teluir Clutchtender
+	6 Pursued Survivor
+	6 To Battle Stations
+	15 Expert Explorers
+	6 Lost Recruit
+	15 Incursion
+	6 Explore the Wreckage
+	15 Debaser Envoy
+	6 Wailing Terror
+	6 Leviathan's Approach
+	6 Endure Forevermore
+	6 Minefield Lurker
+	6 Man Overboard
+	6 Old God's Rage
+	6 Brusque Hauler
+	15 Abandoned Helmet
+	6 Strummer-in-Mourning
+	15 Maiden Voyage
+	15 Bloodwater Entity
+	15 Implode
+	6 Hazardous Minefield
+	6 Interspecies Relations
+	6 Corrupted Terror
+	15 Symbiosis of the Deep
+	6 Detritus Eel
+	6 Kroxan Fleshcarver
+	6 Snaggletooth Monstrosity
+	6 Murk Serpent
+	6 Deep Gods' Emissary
+	6 Fight for Dominance
+	6 Tidal Harmony
+	6 Memories Lost to the Waves
+	6 Dangerous Dive
+	6 Frozen in Ice
+	6 Sample Collector
+	15 Greenshell Scuttler
+	6 Hazar Glowcaster
+	15 Lurking Danger
+	6 Manta Rider
+	6 Glittering Cavecrawler
+	6 Depthshaker Titan
+	6 Doomsday Herald
+	6 Begin the Voyage
+	6 Ancient Helm
+	15 Cut Tether
+	15 Cleanse Contaminants
+	6 Seafloor Comber
+	6 Doomed Voyager
+	6 Lady of Jellyfish
+	6 Lantern Bearer
+	6 Royal Spearguard
+	6 Stranded Bell
+	6 Hull Revenant
+	6 Last Embrace
+	6 Selfless Rescue
+	6 Royal Decree
+	6 Old World Automaton
+	6 Abyssal Invader
+	6 Bronzeplate Intruder
+	6 Colossal Snapjaw
+	6 Narkron Ascendant
+	6 Last Thing You See
+	6 Ironblood Submersible
+	6 Wandering Simulacrum
+	15 Persistent Voyager
+	15 Mind-Fractured General
+	15 Mimic Serpent
+	15 Coral Snapper
+	15 Pearlsteel Nautiloid
+	15 Ironblood Marshals
+	15 Chitinous Chitterer
+	15 Snared into Doom
+	15 Colossus Submersible
+	15 Return and Refuel
+	15 Fury of the Deep
+	15 Frontier Diver
+	15 Far-Seeking Angler
+	15 Bronzeforge Brigade
+	15 See Too Much
+	15 Freeport Illuminator
+	15 Piercer of the Murk
+	15 Agent of Varus
+	15 Haunted Wreckpicker
+	15 Flare of Hope
+	15 Brigade Lieutenant
+	15 Rig Raptor
+	15 Fish Food
+	15 Hullpiercer Leech
+	15 Bloodrush
+	15 Unstable Facility
+	15 Electrifying Husk
+	15 Institute Assistant
+	15 Reanimated Wreck
+	15 Narkron Spellweaver
+	15 Narkron Assailant
+	15 Fervent Matron
+	15 Nautiloid Pod
+	15 Ensnared by Fate
+	15 Thick Skin
+	15 Solace in Hardship
+	15 Lay Claim
+	15 Twinblade Snoutfish
+	15 Eyes in the Pattern
+	15 Pearl Gatherer
+	15 Blighted Leviathan
+	15 Current of the Damned
+	15 Verdris's Angler
+	15 Shark Attack
+	15 Ancient Trident
+	15 Haunted Armor
+	15 Summoned Terror
+	15 Adventurous Impulse
+	15 Chaotic Rebirth
+	15 Lethal Takeover
+	15 Snaggletooth Snapper
+	15 Stillwater Traveler
+	15 Coral Golem
+	15 Migration Home
+	15 Institute Construct
+	15 Zhong's Battleship
+	15 Repurposed Rig
+	15 Violent Struggle
+	15 Edenic Discovery
+	15 Benthic Revelation

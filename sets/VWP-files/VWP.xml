@@ -1,0 +1,3120 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<cockatrice_carddatabase version='4'>
+	<sets>
+		<set>
+			<name>VWP</name>
+			<longname>Veilweep</longname>
+			<settype>Custom</settype>
+			<releasedate>2026-12-14</releasedate>
+		</set>
+	</sets>
+	<cards>
+		<card>
+			<name>Condemned Innocence</name>
+			<text>Sink target nonland permanent an opponent controls. (Turn it face down. It&apos;s a land with &quot;{T}: Add {C}.&quot;)</text>
+			<set rarity="uncommon" picurl="https://provocativemtg.github.io/sets/VWP-files/img/0.png" num="3">VWP</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>1W</manacost>
+				<cmc>2</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Bell of the Condemned</name>
+			<text>When this artifact enters, you may sink another target artifact or creature you control. (Turn it face down. It&apos;s a land with &quot;{T}: Add {C}.&quot;)
+{1}, {T}: Add two mana in any combination of colors.</text>
+			<set rarity="uncommon" picurl="https://provocativemtg.github.io/sets/VWP-files/img/1.png" num="167">VWP</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact</type>
+				<maintype>Artifact</maintype>
+				<manacost>3</manacost>
+				<cmc>3</cmc>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Puckering Scavenger</name>
+			<text>Sacrifice this creature: Destroy target nontoken artifact or enchantment. Activate only as a sorcery.</text>
+			<set rarity="common" picurl="https://provocativemtg.github.io/sets/VWP-files/img/2.png" num="134">VWP</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Horror</type>
+				<maintype>Creature</maintype>
+				<manacost>1G</manacost>
+				<cmc>2</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Shipyard Predator</name>
+			<text>Trample
+This creature enters with an additional +1/+1 counter on it if an opponent lost life this turn.
+{3}, Discard a card: Draw a card.</text>
+			<set rarity="common" picurl="https://provocativemtg.github.io/sets/VWP-files/img/3.png" num="112">VWP</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Shark</type>
+				<maintype>Creature</maintype>
+				<manacost>3R</manacost>
+				<cmc>4</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+				<pt>4/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>King of the Currents</name>
+			<text>Resonate X, where X is this creature&apos;s power. (Whenever this creature attacks, add X {C}. This mana lasts until end of combat.)
+{8}: Put two +1/+1 counters on this creature.</text>
+			<set rarity="uncommon" picurl="https://provocativemtg.github.io/sets/VWP-files/img/4.png" num="155">VWP</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Crocodile Jellyfish</type>
+				<maintype>Creature</maintype>
+				<manacost>1RG</manacost>
+				<cmc>3</cmc>
+				<colors>RG</colors>
+				<coloridentity>RG</coloridentity>
+				<pt>2/4</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Reef Emissary</name>
+			<text>When this creature enters, mill three cards. You may put a land card from among them into your hand. If you don&apos;t, hatch 2. (Put two +1/+1 counters on a Nest you control. If you don&apos;t control one, first create a Nest artifact token with &quot;{2}: This token becomes a 0/0 green Beast creature.&quot;)</text>
+			<set rarity="common" picurl="https://provocativemtg.github.io/sets/VWP-files/img/5.png" num="135">VWP</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Merfolk</type>
+				<maintype>Creature</maintype>
+				<manacost>2G</manacost>
+				<cmc>3</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+				<pt>2/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Size Disparity</name>
+			<text>Until end of turn, target creature you control has base power and toughness 4/4 and has hexproof.
+Voyage {2}{U} (Whenever you attack, you may cast a copy of this from your graveyard by exiling it and paying the voyage cost.)</text>
+			<set rarity="common" picurl="https://provocativemtg.github.io/sets/VWP-files/img/6.png" num="53">VWP</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>1U</manacost>
+				<cmc>2</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Black Communion</name>
+			<text>Look at the top four cards of your library. Put up to two into your hand and the rest into your graveyard. You lose 2 life.</text>
+			<set rarity="common" picurl="https://provocativemtg.github.io/sets/VWP-files/img/7.png" num="62">VWP</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>2B</manacost>
+				<cmc>3</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Lonely Wanderer</name>
+			<text>Elusive (This creature can&apos;t be blocked by creatures with summoning sickness.)
+{5}: Creatures you control get +1/+1 until end of turn. Human and Merfolk creatures you control also gain vigilance until end of turn.</text>
+			<set rarity="common" picurl="https://provocativemtg.github.io/sets/VWP-files/img/8.png" num="17">VWP</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Merfolk Scout</type>
+				<maintype>Creature</maintype>
+				<manacost>1W</manacost>
+				<cmc>2</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Augur of Agonies</name>
+			<text>When this creature enters, choose one —
+• You draw a card and lose 1 life.
+• Hatch 2. (Put two +1/+1 counters on a Nest you control. If you don&apos;t control one, first create a Nest artifact token with &quot;{2}: This token becomes a 0/0 green Beast creature.&quot;)</text>
+			<set rarity="common" picurl="https://provocativemtg.github.io/sets/VWP-files/img/9.png" num="61">VWP</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Merfolk Warlock</type>
+				<maintype>Creature</maintype>
+				<manacost>2B</manacost>
+				<cmc>3</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>2/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Merfolk Siltsifter</name>
+			<text>Elusive (This creature can&apos;t be blocked by creatures with summoning sickness.)
+When this creature enters, draw a card.</text>
+			<set rarity="common" picurl="https://provocativemtg.github.io/sets/VWP-files/img/10.png" num="47">VWP</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Merfolk Scout</type>
+				<maintype>Creature</maintype>
+				<manacost>1U</manacost>
+				<cmc>2</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Bleached Stalker</name>
+			<text>When this creature enters, distribute three +1/+1 counters among one, two, or three target creatures you control.
+Basic landcycling {2} ({2}, Discard this card: Search your library for a basic land card, reveal it, put it into your hand, then shuffle.)</text>
+			<set rarity="common" picurl="https://provocativemtg.github.io/sets/VWP-files/img/11.png" num="2">VWP</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Crab</type>
+				<maintype>Creature</maintype>
+				<manacost>4WW</manacost>
+				<cmc>6</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>3/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Blood Trench Horror</name>
+			<text>Resonate 1 (Whenever this creature attacks, add {C}. This mana lasts until end of combat.)
+{3}: This creature deals 1 damage to each opponent.</text>
+			<set rarity="common" picurl="https://provocativemtg.github.io/sets/VWP-files/img/12.png" num="91">VWP</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Merfolk Vampire Horror</type>
+				<maintype>Creature</maintype>
+				<manacost>2R</manacost>
+				<cmc>3</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+				<pt>3/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Stand in Defiance</name>
+			<text>Stand in Defiance deals 2 damage to target creature or planeswalker. If an opponent lost life this turn, Stand in Defiance deals 2 damage that permanent&apos;s controller.</text>
+			<set rarity="common" picurl="https://provocativemtg.github.io/sets/VWP-files/img/13.png" num="113">VWP</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>R</manacost>
+				<cmc>1</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Undead Ironblood</name>
+			<text>Resonate 1 (Whenever this creature attacks, add {C}. This mana lasts until end of combat.)
+{5}: This creature gets +3/+3 and gains trample until end of turn.</text>
+			<set rarity="common" picurl="https://provocativemtg.github.io/sets/VWP-files/img/14.png" num="144">VWP</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Zombie</type>
+				<maintype>Creature</maintype>
+				<manacost>1G</manacost>
+				<cmc>2</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Kelp Revenant</name>
+			<text>At the beginning of your first main phase, if this card is in your graveyard, you may pay {1}. If you do, return this card from your graveyard to your hand.</text>
+			<set rarity="uncommon" picurl="https://provocativemtg.github.io/sets/VWP-files/img/15.png" num="126">VWP</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Plant Zombie</type>
+				<maintype>Creature</maintype>
+				<manacost>1G</manacost>
+				<cmc>2</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+				<pt>3/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>One with the School</name>
+			<text>Draw a card.
+Hatch 2. (Put two +1/+1 counters on a Nest you control. If you don&apos;t control one, first create a Nest artifact token with &quot;{2}: This token becomes a 0/0 green Beast creature.&quot;)</text>
+			<set rarity="common" picurl="https://provocativemtg.github.io/sets/VWP-files/img/16.png" num="21">VWP</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>1W</manacost>
+				<cmc>2</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Mistress of Pain</name>
+			<text>At the beginning of your end step, create a 1/1 red Fish creature token if an opponent has lost life this turn.
+{2}{B}{R}: This creature deals 1 damage to each player.</text>
+			<set rarity="uncommon" picurl="https://provocativemtg.github.io/sets/VWP-files/img/17.png" num="158">VWP</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Merfolk Zombie</type>
+				<maintype>Creature</maintype>
+				<manacost>BR</manacost>
+				<cmc>2</cmc>
+				<colors>BR</colors>
+				<coloridentity>BR</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Encrusted Darkweaver</name>
+			<text>When this creature enters, target player reveals a number of cards from their hand equal to the number of counters among permanents you control. You choose one of those cards. That player discards that card and loses 1 life.</text>
+			<set rarity="uncommon" picurl="https://provocativemtg.github.io/sets/VWP-files/img/18.png" num="70">VWP</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Merfolk Warlock</type>
+				<maintype>Creature</maintype>
+				<manacost>2B</manacost>
+				<cmc>3</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Narkron Monarch</name>
+			<text>At the beginning of your upkeep, hatch 2. (Put two +1/+1 counters on a Nest you control. If you don&apos;t control one, first create a Nest artifact token with &quot;{2}: This token becomes a 0/0 green Beast creature.&quot;)</text>
+			<set rarity="uncommon" picurl="https://provocativemtg.github.io/sets/VWP-files/img/19.png" num="133">VWP</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Horror Noble</type>
+				<maintype>Creature</maintype>
+				<manacost>2GG</manacost>
+				<cmc>4</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+				<pt>4/4</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Ascend Drenched in Blood</name>
+			<text>Return target creature card with mana value 7 or less from your graveyard to the battlefield. If this spell was cast for its voyage cost, that creature enters tapped and attacking.
+Voyage {3}{B}{B} (Whenever you attack, you may cast a copy of this from your graveyard by exiling it and paying the voyage cost.)</text>
+			<set rarity="uncommon" picurl="https://provocativemtg.github.io/sets/VWP-files/img/20.png" num="60">VWP</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>3B</manacost>
+				<cmc>4</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Nettle Shepherd</name>
+			<text>Flash
+Elusive (This creature can&apos;t be blocked by creatures with summoning sickness.)
+When this creature enters, destroy up to one target creature if it was dealt damage this turn.</text>
+			<set rarity="common" picurl="https://provocativemtg.github.io/sets/VWP-files/img/21.png" num="79">VWP</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Merfolk Warlock</type>
+				<maintype>Creature</maintype>
+				<manacost>3B</manacost>
+				<cmc>4</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>3/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Twinjaw Stalker</name>
+			<text>When this creature dies, hatch 2. (Put two +1/+1 counters on a Nest you control. If you don&apos;t control one, first create a Nest artifact token with &quot;{2}: This token becomes a 0/0 green Beast creature.&quot;)</text>
+			<set rarity="common" picurl="https://provocativemtg.github.io/sets/VWP-files/img/22.png" num="143">VWP</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Merfolk Horror</type>
+				<maintype>Creature</maintype>
+				<manacost>G</manacost>
+				<cmc>1</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Surface Trading</name>
+			<text>When this enchantment enters, mill four cards, then you may return a permanent card from among them to your hand.
+{3}{G}, Exile a land card from your graveyard: Create a 1/1 white Human Survivor creature token. Activate only as a sorcery.</text>
+			<set rarity="uncommon" picurl="https://provocativemtg.github.io/sets/VWP-files/img/23.png" num="140">VWP</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Enchantment</type>
+				<maintype>Enchantment</maintype>
+				<manacost>1G</manacost>
+				<cmc>2</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Segmented Chelicerate</name>
+			<text>Menace
+When this creature enters, another target creature you control gets +2/+0 and gains menace until end of turn.</text>
+			<set rarity="common" picurl="https://provocativemtg.github.io/sets/VWP-files/img/24.png" num="84">VWP</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Kraken</type>
+				<maintype>Creature</maintype>
+				<manacost>3B</manacost>
+				<cmc>4</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>4/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Last Voyage</name>
+			<text>Destroy target creature if it has mana value 3 or less or if it has mana value 6 or greater.</text>
+			<set rarity="uncommon" picurl="https://provocativemtg.github.io/sets/VWP-files/img/25.png" num="76">VWP</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>1B</manacost>
+				<cmc>2</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Drown in the Dark</name>
+			<text>Choose one —
+• Counter target spell unless its controller pays {2}.
+• Draw two cards, then discard two cards.</text>
+			<set rarity="common" picurl="https://provocativemtg.github.io/sets/VWP-files/img/26.png" num="36">VWP</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>1U</manacost>
+				<cmc>2</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Sandswept Hermit</name>
+			<text>When this creature dies, you may sink it. (Turn it face down. It&apos;s a land with &quot;{T}: Add {C}.&quot;)</text>
+			<set rarity="common" picurl="https://provocativemtg.github.io/sets/VWP-files/img/27.png" num="136">VWP</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Crab</type>
+				<maintype>Creature</maintype>
+				<manacost>1G</manacost>
+				<cmc>2</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+				<pt>3/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Resonating Buoy</name>
+			<text>Creatures you control have resonate 1. (Whenever a creature with resonate 1 attacks, add {C}. This mana lasts until end of combat.)
+{3}, {T}: Tap target artifact or creature.</text>
+			<set rarity="uncommon" picurl="https://provocativemtg.github.io/sets/VWP-files/img/28.png" num="174">VWP</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact</type>
+				<maintype>Artifact</maintype>
+				<manacost>3</manacost>
+				<cmc>3</cmc>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Prophetic Prism</name>
+			<text>When this artifact enters, draw a card.
+{1}, {T}: Add one mana of any color.</text>
+			<set rarity="common" picurl="https://provocativemtg.github.io/sets/VWP-files/img/29.png" num="173">VWP</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact</type>
+				<maintype>Artifact</maintype>
+				<manacost>2</manacost>
+				<cmc>2</cmc>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Under Threat</name>
+			<text>Return target nonland permanent to its owner&apos;s hand.
+Voyage {4}{U}{U} (Whenever you attack, you may cast a copy of this from your graveyard by exiling it and paying the voyage cost.)</text>
+			<set rarity="common" picurl="https://provocativemtg.github.io/sets/VWP-files/img/30.png" num="58">VWP</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>1U</manacost>
+				<cmc>2</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>False Lure</name>
+			<text>Target creature gets -2/-2 until end of turn. If that creature is attacking, it gets -4/-4 until end of turn instead.</text>
+			<set rarity="uncommon" picurl="https://provocativemtg.github.io/sets/VWP-files/img/31.png" num="72">VWP</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>B</manacost>
+				<cmc>1</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Inkshrouded Cetacean</name>
+			<text>When this creature enters, each opponent loses 2 life and you gain 2 life.
+Basic landcycling {2} ({2}, Discard this card: Search your library for a basic land card, reveal it, put it into your hand, then shuffle.)</text>
+			<set rarity="common" picurl="https://provocativemtg.github.io/sets/VWP-files/img/32.png" num="74">VWP</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Whale</type>
+				<maintype>Creature</maintype>
+				<manacost>4BB</manacost>
+				<cmc>6</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>7/5</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Yearling Shepherd</name>
+			<text>This spell costs {1} less to cast for each counter among artifacts and creatures you control.
+Whenever another artifact or creature you control dies, if it had counters on it, put those counters on up to one target artifact or creature.</text>
+			<set rarity="uncommon" picurl="https://provocativemtg.github.io/sets/VWP-files/img/33.png" num="165">VWP</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Octopus</type>
+				<maintype>Creature</maintype>
+				<manacost>6BG</manacost>
+				<cmc>8</cmc>
+				<colors>BG</colors>
+				<coloridentity>BG</coloridentity>
+				<pt>6/6</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Eldritch Pactmaker</name>
+			<text>Whenever a creature you control dies or is turned face down, you gain 1 life and draw a card. This ability triggers only once each turn.</text>
+			<set rarity="uncommon" picurl="https://provocativemtg.github.io/sets/VWP-files/img/34.png" num="153">VWP</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Horror</type>
+				<maintype>Creature</maintype>
+				<manacost>1WB</manacost>
+				<cmc>3</cmc>
+				<colors>WB</colors>
+				<coloridentity>WB</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Conqueror of Fathoms</name>
+			<text>Resonate 2 (Whenever this creature attacks, add {C}{C}. This mana lasts until end of combat.)
+When this creature enters, discard up to two cards, then draw that many cards.
+Whenever you attack, you may cast target artifact card from your graveyard. If you do, it enters with a finality counter on it.</text>
+			<set rarity="uncommon" picurl="https://provocativemtg.github.io/sets/VWP-files/img/35.png" num="150">VWP</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Survivor</type>
+				<maintype>Creature</maintype>
+				<manacost>2RW</manacost>
+				<cmc>4</cmc>
+				<colors>WR</colors>
+				<coloridentity>WR</coloridentity>
+				<pt>4/4</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Sanctum Matron</name>
+			<text>When this creature enters, hatch 2. (Put two +1/+1 counters on a Nest you control. If you don&apos;t control one, first create a Nest artifact token with &quot;{2}: This token becomes a 0/0 green Beast creature.&quot;)
+Whenever a Nest you control becomes a creature, put a +1/+1 counter on it and this creature.</text>
+			<set rarity="uncommon" picurl="https://provocativemtg.github.io/sets/VWP-files/img/36.png" num="161">VWP</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Beast</type>
+				<maintype>Creature</maintype>
+				<manacost>1GW</manacost>
+				<cmc>3</cmc>
+				<colors>WG</colors>
+				<coloridentity>WG</coloridentity>
+				<pt>2/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Tyrant of the Coral Crags</name>
+			<text>Elusive (This creature can&apos;t be blocked by creatures with summoning sickness.)
+When this creature enters, sink it unless you pay {4}. (To sink it, turn it face down. It&apos;s a land with &quot;{T}: Add {C}.&quot;)
+Whenever this creature enters or attacks, draw a card.</text>
+			<set rarity="uncommon" picurl="https://provocativemtg.github.io/sets/VWP-files/img/37.png" num="163">VWP</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Dragon Kraken</type>
+				<maintype>Creature</maintype>
+				<manacost>1GU</manacost>
+				<cmc>3</cmc>
+				<colors>UG</colors>
+				<coloridentity>UG</coloridentity>
+				<pt>7/7</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Angler of Souls</name>
+			<text>This creature gets +X/+0, where X is the greatest mana value among cards in your graveyard.
+Whenever this creature enters or attacks, you may draw a card. If you do, discard a card.</text>
+			<set rarity="uncommon" picurl="https://provocativemtg.github.io/sets/VWP-files/img/38.png" num="146">VWP</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Zombie Leviathan</type>
+				<maintype>Creature</maintype>
+				<manacost>3UBB</manacost>
+				<cmc>6</cmc>
+				<colors>UB</colors>
+				<coloridentity>UB</coloridentity>
+				<pt>0/7</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Deep Sea Trawler</name>
+			<text>Elusive (This Vehicle can&apos;t be blocked by creatures with summoning sickness.)
+Human and Merfolk creatures you control get +1/+1.
+Crew 4</text>
+			<set rarity="uncommon" picurl="https://provocativemtg.github.io/sets/VWP-files/img/39.png" num="151">VWP</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact — Vehicle</type>
+				<maintype>Artifact</maintype>
+				<manacost>WU</manacost>
+				<cmc>2</cmc>
+				<colors>WU</colors>
+				<coloridentity>WU</coloridentity>
+				<pt>6/5</pt>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Salvager Deployment</name>
+			<text>Create two 1/1 white Human Survivor creature tokens.
+Flashback—{3}{R}, Sacrifice an artifact. (You may cast this card from your graveyard for its flashback cost. Then exile it.)</text>
+			<set rarity="common" picurl="https://provocativemtg.github.io/sets/VWP-files/img/40.png" num="109">VWP</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>1R</manacost>
+				<cmc>2</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Translucent Guardian</name>
+			<text>Resonate 1 (Whenever this creature attacks, add {C}. This mana lasts until end of combat.)
+You don&apos;t lose unspent {C} as steps and phases end.
+You may spend {C} as though it were mana of any color.</text>
+			<set rarity="uncommon" picurl="https://provocativemtg.github.io/sets/VWP-files/img/41.png" num="142">VWP</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Merfolk Warrior</type>
+				<maintype>Creature</maintype>
+				<manacost>2G</manacost>
+				<cmc>3</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+				<pt>3/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Leviathan Egg</name>
+			<text>{6}, {T}: You gain 2 life and draw a card. This ability costs {X} less to activate, where X is the greatest mana value among other permanents you control.</text>
+			<set rarity="uncommon" picurl="https://provocativemtg.github.io/sets/VWP-files/img/42.png" num="156">VWP</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact</type>
+				<maintype>Artifact</maintype>
+				<manacost>GU</manacost>
+				<cmc>2</cmc>
+				<colors>UG</colors>
+				<coloridentity>UG</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Pressurized Divesuit</name>
+			<text>Equipped creature gets +1/+0 and has elusive. (Equipped creature can&apos;t be blocked by creatures with summoning sickness.)
+Whenever equipped creature attacks, surveil 1. (Look at the top card of your library. You may put it into your graveyard.)
+Equip {2}</text>
+			<set rarity="common" picurl="https://provocativemtg.github.io/sets/VWP-files/img/43.png" num="172">VWP</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact — Equipment</type>
+				<maintype>Artifact</maintype>
+				<manacost>2</manacost>
+				<cmc>2</cmc>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Pearlsteel Explorer</name>
+			<text>Elusive (This creature can&apos;t be blocked by creatures with summoning sickness.)
+When this creature enters, tap up to two target creatures. If you tapped only one creature this way, put a stun counter on it.</text>
+			<set rarity="common" picurl="https://provocativemtg.github.io/sets/VWP-files/img/44.png" num="51">VWP</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Survivor</type>
+				<maintype>Creature</maintype>
+				<manacost>3U</manacost>
+				<cmc>4</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>3/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Corpse Puppet</name>
+			<text>Resonate 1 (Whenever this creature attacks, add {C}. This mana lasts until end of combat.)
+This creature can&apos;t block.
+{2}{B}: Return this card from your graveyard to the battlefield.</text>
+			<set rarity="uncommon" picurl="https://provocativemtg.github.io/sets/VWP-files/img/45.png" num="64">VWP</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Zombie Horror</type>
+				<maintype>Creature</maintype>
+				<manacost>B</manacost>
+				<cmc>1</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>2/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Crewmate&apos;s Sabotage</name>
+			<text>Choose one —
+• Target opponent discards two cards.
+• Crewmate&apos;s Sabotage deals 2 damage to any target and you gain 2 life.</text>
+			<set rarity="common" picurl="https://provocativemtg.github.io/sets/VWP-files/img/46.png" num="66">VWP</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>2B</manacost>
+				<cmc>3</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Beckoning Memory</name>
+			<text>Choose one or both —
+• Destroy target creature with mana value 3 or less.
+• Return target creature card with mana value 3 or less from your graveyard to the battlefield.</text>
+			<set rarity="uncommon" picurl="https://provocativemtg.github.io/sets/VWP-files/img/47.png" num="147">VWP</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>1WBB</manacost>
+				<cmc>4</cmc>
+				<colors>WB</colors>
+				<coloridentity>WB</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Possessive Caress</name>
+			<text>As an additional cost to cast this spell, you may sacrifice an artifact or creature or pay {3}.
+Sink target creature. If this spell&apos;s additional cost was paid, exile that creature instead. (To sink a permanent, turn it face down. It&apos;s a land with &quot;{T}: Add {C}.&quot;)</text>
+			<set rarity="common" picurl="https://provocativemtg.github.io/sets/VWP-files/img/48.png" num="81">VWP</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>1B</manacost>
+				<cmc>2</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Sentimental Keepsake</name>
+			<text>When this artifact enters or leaves the battlefield, exile the top card of your library. You may play that card until your next end step.
+Voyage {2}{R} (Whenever you attack, you may cast a copy of this from your graveyard by exiling it and paying the voyage cost.)</text>
+			<set rarity="common" picurl="https://provocativemtg.github.io/sets/VWP-files/img/49.png" num="110">VWP</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact</type>
+				<maintype>Artifact</maintype>
+				<manacost>R</manacost>
+				<cmc>1</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Seize Upon</name>
+			<text>Target opponent reveals their hand. You choose a nonland card from it. That player discards that card if it has mana value 2 or less or if they lost life this turn.</text>
+			<set rarity="common" picurl="https://provocativemtg.github.io/sets/VWP-files/img/50.png" num="85">VWP</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>B</manacost>
+				<cmc>1</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Escorted Diver</name>
+			<text>When this creature enters or dies, create a 1/1 blue Merfolk creature token with elusive. (It can&apos;t be blocked by creatures with summoning sickness.)</text>
+			<set rarity="common" picurl="https://provocativemtg.github.io/sets/VWP-files/img/51.png" num="6">VWP</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Survivor</type>
+				<maintype>Creature</maintype>
+				<manacost>2W</manacost>
+				<cmc>3</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>2/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Freeport Steelcutter</name>
+			<text>When this creature enters, create a Clue token. (It&apos;s an artifact with &quot;{2}, Sacrifice this token: Draw a card.&quot;)
+As long as you&apos;ve activated an ability of an artifact this turn, this creature gets +1/+0.</text>
+			<set rarity="uncommon" picurl="https://provocativemtg.github.io/sets/VWP-files/img/52.png" num="9">VWP</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Survivor</type>
+				<maintype>Creature</maintype>
+				<manacost>W</manacost>
+				<cmc>1</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Teluir Clutchtender</name>
+			<text>This creature can&apos;t attack alone.
+When this creature enters, hatch 3. (Put three +1/+1 counters on a Nest you control. If you don&apos;t control one, first create a Nest artifact token with &quot;{2}: This token becomes a 0/0 green Beast creature.&quot;)</text>
+			<set rarity="common" picurl="https://provocativemtg.github.io/sets/VWP-files/img/53.png" num="29">VWP</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Octopus Shapeshifter</type>
+				<maintype>Creature</maintype>
+				<manacost>2W</manacost>
+				<cmc>3</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>3/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Pursued Survivor</name>
+			<text>{2}, Exile this card from your graveyard: Hatch 3. Activate only during your turn. (Put three +1/+1 counters on a Nest you control. If you don&apos;t control one, first create a Nest artifact token with &quot;{2}: This token becomes a 0/0 green Beast creature.&quot;)</text>
+			<set rarity="common" picurl="https://provocativemtg.github.io/sets/VWP-files/img/54.png" num="82">VWP</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Survivor</type>
+				<maintype>Creature</maintype>
+				<manacost>1B</manacost>
+				<cmc>2</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>3/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>To Battle Stations</name>
+			<text>Choose one —
+• To Battle Stations deals 6 damage to target creature or planeswalker.
+• Destroy target Vehicle.</text>
+			<set rarity="common" picurl="https://provocativemtg.github.io/sets/VWP-files/img/55.png" num="116">VWP</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>3R</manacost>
+				<cmc>4</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Expert Explorers</name>
+			<text>Resonate 2 (Whenever this creature attacks, add {C}{C}. This mana lasts until end of combat.)
+{T}: Add {R}.</text>
+			<set rarity="uncommon" picurl="https://provocativemtg.github.io/sets/VWP-files/img/56.png" num="100">VWP</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Survivor</type>
+				<maintype>Creature</maintype>
+				<manacost>1R</manacost>
+				<cmc>2</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+				<pt>3/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Lost Recruit</name>
+			<text>Whenever an artifact you control enters, put a +1/+1 counter on this creature if it has no +1/+1 counters on it.
+{W}, {T}: Move a +1/+1 counter from this creature to target Nest you control. Activate only as a sorcery.</text>
+			<set rarity="common" picurl="https://provocativemtg.github.io/sets/VWP-files/img/57.png" num="18">VWP</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Survivor</type>
+				<maintype>Creature</maintype>
+				<manacost>W</manacost>
+				<cmc>1</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Incursion</name>
+			<text>Exile target creature you own, then return it to the battlefield under your control. If you cast this spell for its voyage cost and that creature was attacking, return it to the battlefield tapped and attacking.
+Voyage {U} (Whenever you attack, you may cast a copy of this from your graveyard by exiling it and paying the voyage cost.)</text>
+			<set rarity="uncommon" picurl="https://provocativemtg.github.io/sets/VWP-files/img/58.png" num="43">VWP</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>U</manacost>
+				<cmc>1</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Explore the Wreckage</name>
+			<text>You may sacrifice an artifact or discard a card. If you do, draw two cards.
+Voyage {3}{R} (Whenever you attack, you may cast a copy of this from your graveyard by exiling it and paying the voyage cost.)</text>
+			<set rarity="common" picurl="https://provocativemtg.github.io/sets/VWP-files/img/59.png" num="101">VWP</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>2R</manacost>
+				<cmc>3</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Debaser Envoy</name>
+			<text>Flash
+Elusive (This creature can&apos;t be blocked by creatures with summoning sickness.)
+When this creature enters, tap up to one target creature an opponent controls. That creature loses all abilities for as long as you control this creature.</text>
+			<set rarity="uncommon" picurl="https://provocativemtg.github.io/sets/VWP-files/img/60.png" num="33">VWP</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Merfolk Horror</type>
+				<maintype>Creature</maintype>
+				<manacost>1U</manacost>
+				<cmc>2</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>2/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Wailing Terror</name>
+			<text>Haste
+When this creature enters, put a +1/+1 counter on another target creature you control. It gains trample until end of turn.</text>
+			<set rarity="common" picurl="https://provocativemtg.github.io/sets/VWP-files/img/61.png" num="145">VWP</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Kraken</type>
+				<maintype>Creature</maintype>
+				<manacost>4G</manacost>
+				<cmc>5</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+				<pt>4/4</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Leviathan&apos;s Approach</name>
+			<text>Choose one —
+• Hatch 5. (Put five +1/+1 counters on a Nest you control. If you don&apos;t control one, first create a Nest artifact token with &quot;{2}: This token becomes a 0/0 green Beast creature.&quot;)
+• Hatch 3, then a Nest you control becomes a 0/0 green Beast creature.</text>
+			<set rarity="common" picurl="https://provocativemtg.github.io/sets/VWP-files/img/62.png" num="127">VWP</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>2G</manacost>
+				<cmc>3</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Endure Forevermore</name>
+			<text>Flash
+Enchant creature
+Enchanted creature gets +1/+0 and has &quot;When this creature dies, return it to the battlefield tapped under its owner&apos;s control.&quot;
+Voyage {3}{B}{B} (Whenever you attack, you may cast a copy of this from your graveyard by exiling it and paying the voyage cost.)</text>
+			<set rarity="common" picurl="https://provocativemtg.github.io/sets/VWP-files/img/63.png" num="71">VWP</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Enchantment — Aura</type>
+				<maintype>Enchantment</maintype>
+				<manacost>1B</manacost>
+				<cmc>2</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Minefield Lurker</name>
+			<text>Resonate 2 (Whenever this creature attacks, add {C}{C}. This mana lasts until end of combat.)
+{8}: Creatures you control get +2/+0 until end of turn.</text>
+			<set rarity="common" picurl="https://provocativemtg.github.io/sets/VWP-files/img/64.png" num="131">VWP</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Horror</type>
+				<maintype>Creature</maintype>
+				<manacost>3G</manacost>
+				<cmc>4</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+				<pt>4/4</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Man Overboard</name>
+			<text>Destroy target creature. Target player mills three cards.</text>
+			<set rarity="common" picurl="https://provocativemtg.github.io/sets/VWP-files/img/65.png" num="78">VWP</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>3B</manacost>
+				<cmc>4</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Old God&apos;s Rage</name>
+			<text>As an additional cost to cast this spell, pay {2} or sink two face-up lands you control. (To sink a permanent, turn it face down. It&apos;s a land with &quot;{T}: Add {C}.&quot;)
+Counter target spell. If a spell is counted this way, exile it instead of putting it in its owner&apos;s graveyard.</text>
+			<set rarity="common" picurl="https://provocativemtg.github.io/sets/VWP-files/img/66.png" num="50">VWP</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>UU</manacost>
+				<cmc>2</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Brusque Hauler</name>
+			<text>{4}{G}, Exile this card from your graveyard: Return another target permanent card from your graveyard to your hand.</text>
+			<set rarity="common" picurl="https://provocativemtg.github.io/sets/VWP-files/img/67.png" num="117">VWP</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Survivor</type>
+				<maintype>Creature</maintype>
+				<manacost>2G</manacost>
+				<cmc>3</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+				<pt>3/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Abandoned Helmet</name>
+			<text>{T}: Return another target permanent you control to its owner&apos;s hand. Activate only during your turn.</text>
+			<set rarity="uncommon" picurl="https://provocativemtg.github.io/sets/VWP-files/img/68.png" num="1">VWP</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact</type>
+				<maintype>Artifact</maintype>
+				<manacost>2W</manacost>
+				<cmc>3</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Strummer-in-Mourning</name>
+			<text>Whenever this creature attacks, this creature deals 1 damage to each opponent.</text>
+			<set rarity="common" picurl="https://provocativemtg.github.io/sets/VWP-files/img/69.png" num="114">VWP</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Merfolk Bard</type>
+				<maintype>Creature</maintype>
+				<manacost>R</manacost>
+				<cmc>1</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+				<pt>1/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Maiden Voyage</name>
+			<text>Draw a card. You may sink a card from your hand. (Put it onto the battlefield face down. It&apos;s a land with &quot;{T}: Add {C}.&quot;)</text>
+			<set rarity="uncommon" picurl="https://provocativemtg.github.io/sets/VWP-files/img/70.png" num="128">VWP</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>1G</manacost>
+				<cmc>2</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Bloodwater Entity</name>
+			<text>Trample, haste
+At the beginning of your end step, put a +1/+1 counter on this creature for each player that lost life this turn.</text>
+			<set rarity="uncommon" picurl="https://provocativemtg.github.io/sets/VWP-files/img/71.png" num="93">VWP</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Elemental</type>
+				<maintype>Creature</maintype>
+				<manacost>1R</manacost>
+				<cmc>2</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Implode</name>
+			<text>Kicker {3} (You may pay an additional {3} as you cast this spell.)
+Implode deals 4 damage to target creature or planeswalker. Excess damage is dealt to you instead. If this spell was kicked, excess damage is dealt to that permanent&apos;s controller instead.</text>
+			<set rarity="uncommon" picurl="https://provocativemtg.github.io/sets/VWP-files/img/72.png" num="102">VWP</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>R</manacost>
+				<cmc>1</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Hazardous Minefield</name>
+			<text>Flash
+{3}, {T}, Sacrifice this artifact: It deals 3 damage to target creature.
+{5}, {T}, Sacrifice this artifact: Sink target creature or Vehicle. (Turn it face down. It&apos;s a land with &quot;{T}: Add {C}.&quot;)</text>
+			<set rarity="common" picurl="https://provocativemtg.github.io/sets/VWP-files/img/73.png" num="168">VWP</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact</type>
+				<maintype>Artifact</maintype>
+				<manacost>1</manacost>
+				<cmc>1</cmc>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Interspecies Relations</name>
+			<text>Surveil 1, then draw a card. (To surveil 1, look at the top card of your library. You may put it into your graveyard.)
+Voyage—{U}, Behold a Human and a Merfolk. (Whenever you attack, you may cast a copy of this from your graveyard by exiling it and paying the voyage cost.)</text>
+			<set rarity="common" picurl="https://provocativemtg.github.io/sets/VWP-files/img/74.png" num="44">VWP</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>U</manacost>
+				<cmc>1</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Corrupted Terror</name>
+			<text>Elusive (This creature can&apos;t be blocked by creatures with summoning sickness.)
+{3}{B}: Return this card from your graveyard to your hand.</text>
+			<set rarity="common" picurl="https://provocativemtg.github.io/sets/VWP-files/img/75.png" num="65">VWP</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Merfolk Horror</type>
+				<maintype>Creature</maintype>
+				<manacost>1B</manacost>
+				<cmc>2</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Symbiosis of the Deep</name>
+			<text>Draw two cards.
+Voyage {1}{U} (Whenever you attack, you may cast a copy of this from your graveyard by exiling it and paying the voyage cost.)</text>
+			<set rarity="uncommon" picurl="https://provocativemtg.github.io/sets/VWP-files/img/76.png" num="55">VWP</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>3U</manacost>
+				<cmc>4</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Detritus Eel</name>
+			<text>Deathtouch
+Exhaust — {4}: Put two +1/+1 counters on this creature. (Activate each exhaust ability only once.)</text>
+			<set rarity="common" picurl="https://provocativemtg.github.io/sets/VWP-files/img/77.png" num="68">VWP</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Fish</type>
+				<maintype>Creature</maintype>
+				<manacost>B</manacost>
+				<cmc>1</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Kroxan Fleshcarver</name>
+			<text>Menace
+{3}, Sacrifice another creature or artifact: Draw a card. If the sacrificed permanent had one or more counters on it, you gain 1 life.</text>
+			<set rarity="common" picurl="https://provocativemtg.github.io/sets/VWP-files/img/78.png" num="75">VWP</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Crab Horror</type>
+				<maintype>Creature</maintype>
+				<manacost>2B</manacost>
+				<cmc>3</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>2/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Snaggletooth Monstrosity</name>
+			<text>Voyage {4}{B}{B} (Whenever you attack, you may cast a copy of this from your graveyard by exiling it and paying the voyage cost.)</text>
+			<set rarity="common" picurl="https://provocativemtg.github.io/sets/VWP-files/img/79.png" num="86">VWP</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Shark Kraken</type>
+				<maintype>Creature</maintype>
+				<manacost>4B</manacost>
+				<cmc>5</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>5/4</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Murk Serpent</name>
+			<text>When this creature enters, put three +1/+1 counters on target creature or Nest you control. Then you gain 1 life for each counter on that permanent.
+This creature can&apos;t be blocked by creatures with power 2 or less.</text>
+			<set rarity="common" picurl="https://provocativemtg.github.io/sets/VWP-files/img/80.png" num="132">VWP</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Serpent</type>
+				<maintype>Creature</maintype>
+				<manacost>5GG</manacost>
+				<cmc>7</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+				<pt>5/5</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Deep Gods&apos; Emissary</name>
+			<text>Trample
+Whenever this creature becomes the target of a spell or ability an opponent controls, you may draw a card.
+Basic landcycling {2} ({2}, Discard this card: Search your library for a basic land card, reveal it, put it into your hand, then shuffle.)</text>
+			<set rarity="common" picurl="https://provocativemtg.github.io/sets/VWP-files/img/81.png" num="121">VWP</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Leviathan</type>
+				<maintype>Creature</maintype>
+				<manacost>4GG</manacost>
+				<cmc>6</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+				<pt>6/6</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Fight for Dominance</name>
+			<text>Choose one —
+• Target creature you control deals damage equal to its power to target creature or planeswalker an opponent controls.
+• Target Nest you control becomes a 0/0 green Beast. It deals damage equal to its power to target creature or planeswalker an opponent controls.</text>
+			<set rarity="common" picurl="https://provocativemtg.github.io/sets/VWP-files/img/82.png" num="122">VWP</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>1G</manacost>
+				<cmc>2</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Tidal Harmony</name>
+			<text>Target artifact or creature you control gains hexproof and indestructible until end of turn. If it has a counter on it, you may put another counter of that kind on it.</text>
+			<set rarity="common" picurl="https://provocativemtg.github.io/sets/VWP-files/img/83.png" num="141">VWP</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>G</manacost>
+				<cmc>1</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Memories Lost to the Waves</name>
+			<text>Mill two cards. You may put a permanent card from among them into your hand.
+Voyage {4}{G} (Whenever you attack, you may cast a copy of this from your graveyard by exiling it and paying the voyage cost.)</text>
+			<set rarity="common" picurl="https://provocativemtg.github.io/sets/VWP-files/img/84.png" num="129">VWP</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>G</manacost>
+				<cmc>1</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Dangerous Dive</name>
+			<text>Choose one —
+• Search your library for a basic land card, put it onto the battlefield tapped, then shuffle.
+• Destroy target creature with elusive.</text>
+			<set rarity="common" picurl="https://provocativemtg.github.io/sets/VWP-files/img/85.png" num="120">VWP</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>2G</manacost>
+				<cmc>3</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Frozen in Ice</name>
+			<text>Enchant creature
+When this Aura enters, tap enchanted creature.
+Enchanted creature loses all abilities and can&apos;t become untapped.</text>
+			<set rarity="common" picurl="https://provocativemtg.github.io/sets/VWP-files/img/86.png" num="39">VWP</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Enchantment — Aura</type>
+				<maintype>Enchantment</maintype>
+				<manacost>2U</manacost>
+				<cmc>3</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Sample Collector</name>
+			<text>Elusive (This creature can&apos;t be blocked by creatures with summoning sickness.)
+Whenever you cast a noncreature spell, put a +1/+1 counter on this creature.</text>
+			<set rarity="common" picurl="https://provocativemtg.github.io/sets/VWP-files/img/87.png" num="52">VWP</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Survivor</type>
+				<maintype>Creature</maintype>
+				<manacost>2U</manacost>
+				<cmc>3</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Greenshell Scuttler</name>
+			<text>Landfall — Whenever a land you control enters, hatch 2. (Put two +1/+1 counters on a Nest you control. If you don&apos;t control one, first create a Nest artifact token with &quot;{2}: This token becomes a 0/0 green Beast creature.&quot;)</text>
+			<set rarity="uncommon" picurl="https://provocativemtg.github.io/sets/VWP-files/img/88.png" num="125">VWP</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Crab</type>
+				<maintype>Creature</maintype>
+				<manacost>G</manacost>
+				<cmc>1</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+				<pt>0/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Hazar Glowcaster</name>
+			<text>When this creature enters, target creature an opponent controls gets -X/-0 until your next turn, where X is the number of cards in your graveyard.
+Voyage {3}{U}{U} (Whenever you attack, you may cast a copy of this from your graveyard by exiling it and paying the voyage cost.)</text>
+			<set rarity="common" picurl="https://provocativemtg.github.io/sets/VWP-files/img/89.png" num="41">VWP</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Merfolk Wizard</type>
+				<maintype>Creature</maintype>
+				<manacost>2U</manacost>
+				<cmc>3</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>3/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Lurking Danger</name>
+			<text>Whenever one or more cards leave your graveyard, create a 2/1 black Shark creature token. This ability triggers only once each turn.
+{4}: Surveil 1. (Look at the top card of your library. You may put it into your graveyard.)</text>
+			<set rarity="uncommon" picurl="https://provocativemtg.github.io/sets/VWP-files/img/90.png" num="77">VWP</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Enchantment</type>
+				<maintype>Enchantment</maintype>
+				<manacost>1B</manacost>
+				<cmc>2</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Manta Rider</name>
+			<text>Elusive (This creature can&apos;t be blocked by creatures with summoning sickness.)
+When this creature enters, mill two cards. When you do, you may return target instant or sorcery card from your graveyard to your hand.</text>
+			<set rarity="common" picurl="https://provocativemtg.github.io/sets/VWP-files/img/91.png" num="46">VWP</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Survivor</type>
+				<maintype>Creature</maintype>
+				<manacost>4U</manacost>
+				<cmc>5</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>3/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Glittering Cavecrawler</name>
+			<text>Vigilance
+This creature gets +2/+0 as long as there&apos;s a card with mana value 6 or greater in your graveyard.
+{4}: Surveil 1. (Look at the top card of your library. You may put it into your graveyard.)</text>
+			<set rarity="common" picurl="https://provocativemtg.github.io/sets/VWP-files/img/92.png" num="40">VWP</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Squid</type>
+				<maintype>Creature</maintype>
+				<manacost>2U</manacost>
+				<cmc>3</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>1/4</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Depthshaker Titan</name>
+			<text>{8}: This creature can&apos;t be blocked this turn. This ability costs {1} less to activate for each card in your graveyard.
+Basic landcycling {2} ({2}, Discard this card: Search your library for a basic land card, reveal it, put it into your hand, then shuffle.)</text>
+			<set rarity="common" picurl="https://provocativemtg.github.io/sets/VWP-files/img/93.png" num="34">VWP</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Octopus</type>
+				<maintype>Creature</maintype>
+				<manacost>4UU</manacost>
+				<cmc>6</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>5/7</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Doomsday Herald</name>
+			<text>Defender
+As long as you&apos;ve cast a noncreature spell this turn, this creature can attack as though it didn&apos;t have defender.</text>
+			<set rarity="common" picurl="https://provocativemtg.github.io/sets/VWP-files/img/94.png" num="35">VWP</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Fish</type>
+				<maintype>Creature</maintype>
+				<manacost>1U</manacost>
+				<cmc>2</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>3/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Begin the Voyage</name>
+			<text>As long as its your turn, this spell costs {1} less to cast.
+Draw three cards. Create a 1/1 white Human Survivor creature token.</text>
+			<set rarity="common" picurl="https://provocativemtg.github.io/sets/VWP-files/img/95.png" num="30">VWP</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>4UU</manacost>
+				<cmc>6</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Ancient Helm</name>
+			<text>Flash
+When this Equipment enters, attach it to target creature you control. That creature gains first strike until end of turn.
+Equipped creature gets +2/+0.
+Equip {2} ({2}: Attach to target creature you control. Equip only as a sorcery.)</text>
+			<set rarity="common" picurl="https://provocativemtg.github.io/sets/VWP-files/img/96.png" num="90">VWP</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact — Equipment</type>
+				<maintype>Artifact</maintype>
+				<manacost>1R</manacost>
+				<cmc>2</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Cut Tether</name>
+			<text>Sink target artifact or enchantment. (Turn it face down. It&apos;s a land with &quot;{T}: Add {C}.&quot;)
+Cycling {2}{G} ({2}{G}, Discard this card: Draw a card.)</text>
+			<set rarity="uncommon" picurl="https://provocativemtg.github.io/sets/VWP-files/img/97.png" num="119">VWP</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>G</manacost>
+				<cmc>1</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Cleanse Contaminants</name>
+			<text>This spell costs {1} less to cast for every seven cards in your graveyard.
+Counter target spell unless its controller pays {X}.</text>
+			<set rarity="uncommon" picurl="https://provocativemtg.github.io/sets/VWP-files/img/98.png" num="31">VWP</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>XU</manacost>
+				<cmc>1</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Seafloor Comber</name>
+			<text>Elusive (This Vehicle can&apos;t be blocked by creatures with summoning sickness.)
+When this Vehicle enters, create a 1/1 blue Merfolk creature token with elusive.
+Crew 1</text>
+			<set rarity="common" picurl="https://provocativemtg.github.io/sets/VWP-files/img/99.png" num="26">VWP</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact — Vehicle</type>
+				<maintype>Artifact</maintype>
+				<manacost>4W</manacost>
+				<cmc>5</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>5/4</pt>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Doomed Voyager</name>
+			<text>This creature enters with a +!/+1 counter on it.
+When this creature dies, you may put its counters on target creature you control.</text>
+			<set rarity="common" picurl="https://provocativemtg.github.io/sets/VWP-files/img/100.png" num="4">VWP</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Survivor</type>
+				<maintype>Creature</maintype>
+				<manacost>1W</manacost>
+				<cmc>2</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>2/0</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Lady of Jellyfish</name>
+			<text>When this creature enters, you may return another target permanent you control to its owner&apos;s hand. If you do, you gain 2 life.</text>
+			<set rarity="common" picurl="https://provocativemtg.github.io/sets/VWP-files/img/101.png" num="14">VWP</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Jellyfish Spirit</type>
+				<maintype>Creature</maintype>
+				<manacost>2W</manacost>
+				<cmc>3</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>3/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Lantern Bearer</name>
+			<text>Whenever an artifact you control enters, tap up to one target creature an opponent controls.</text>
+			<set rarity="common" picurl="https://provocativemtg.github.io/sets/VWP-files/img/102.png" num="15">VWP</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Survivor</type>
+				<maintype>Creature</maintype>
+				<manacost>3W</manacost>
+				<cmc>4</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>3/4</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Royal Spearguard</name>
+			<text>Whenever this creature attacks, you may pay {1}. If you do, target attacking Human or Merfolk gains indestructible until end of turn.</text>
+			<set rarity="common" picurl="https://provocativemtg.github.io/sets/VWP-files/img/103.png" num="25">VWP</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Merfolk Warrior</type>
+				<maintype>Creature</maintype>
+				<manacost>3W</manacost>
+				<cmc>4</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>4/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Stranded Bell</name>
+			<text>When this artifact enters, exile target nonland permanent an opponent controls until this artifact leaves the battlefield.
+{1}, {T}: Target creature you control gets +1/+1 until end of turn. Activate only as a sorcery.</text>
+			<set rarity="common" picurl="https://provocativemtg.github.io/sets/VWP-files/img/104.png" num="28">VWP</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact</type>
+				<maintype>Artifact</maintype>
+				<manacost>2W</manacost>
+				<cmc>3</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Hull Revenant</name>
+			<text>When this creature enters, surveil 2.
+Voyage {4} (Whenever you attack, you may cast a copy of this from your graveyard by exiling it and paying the voyage cost.)</text>
+			<set rarity="common" picurl="https://provocativemtg.github.io/sets/VWP-files/img/105.png" num="169">VWP</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact Creature — Spirit</type>
+				<maintype>Creature</maintype>
+				<manacost>6</manacost>
+				<cmc>6</cmc>
+				<pt>5/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Last Embrace</name>
+			<text>Last Embrace deals 2 damage to target tapped creature. If you control both a Human and a Merfolk, Last Embrace deals 5 damage to that creature instead.</text>
+			<set rarity="common" picurl="https://provocativemtg.github.io/sets/VWP-files/img/106.png" num="16">VWP</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>W</manacost>
+				<cmc>1</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Selfless Rescue</name>
+			<text>Return target creature card with mana value 3 or less from your graveyard to the battlefield.
+Voyage {3}{W}{W} (Whenever you attack, you may cast a copy of this from your graveyard by exiling it and paying the voyage cost.)</text>
+			<set rarity="common" picurl="https://provocativemtg.github.io/sets/VWP-files/img/107.png" num="27">VWP</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>1W</manacost>
+				<cmc>2</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Royal Decree</name>
+			<text>Choose one —
+• Target creature gets +2/+2 and gains elusive until end of turn. (That creature can&apos;t be blocked by creatures with summoning sickness.)
+• Destroy target creature with power 4 or greater.</text>
+			<set rarity="common" picurl="https://provocativemtg.github.io/sets/VWP-files/img/108.png" num="24">VWP</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>1W</manacost>
+				<cmc>2</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Old World Automaton</name>
+			<text>Whenever another artifact or creature you control enters, this creature deals 1 damage to each opponent.</text>
+			<set rarity="common" picurl="https://provocativemtg.github.io/sets/VWP-files/img/109.png" num="106">VWP</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact Creature — Construct Soldier</type>
+				<maintype>Creature</maintype>
+				<manacost>2R</manacost>
+				<cmc>3</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+				<pt>2/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Abyssal Invader</name>
+			<text>Prowess (Whenever you cast a noncreature spell, this creature gets +1/+1 until end of turn.)
+When this creature enters, you may discard a card. If you do, draw a card.</text>
+			<set rarity="common" picurl="https://provocativemtg.github.io/sets/VWP-files/img/110.png" num="88">VWP</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Survivor</type>
+				<maintype>Creature</maintype>
+				<manacost>1R</manacost>
+				<cmc>2</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+				<pt>2/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Bronzeplate Intruder</name>
+			<text>Haste
+At the beginning of combat on your turn, target creature you control gets +1/+0 until end of turn.</text>
+			<set rarity="common" picurl="https://provocativemtg.github.io/sets/VWP-files/img/111.png" num="95">VWP</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Survivor</type>
+				<maintype>Creature</maintype>
+				<manacost>2R</manacost>
+				<cmc>3</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Colossal Snapjaw</name>
+			<text>Menace
+When this creature enters, you may sacrifice an artifact or discard a card. When you do, this creature deals 2 damage to any target.
+Basic landcycling {2} ({2}, Discard this card: Search your library for a basic land card, reveal it, put it into your hand, then shuffle.)</text>
+			<set rarity="common" picurl="https://provocativemtg.github.io/sets/VWP-files/img/112.png" num="98">VWP</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Leviathan</type>
+				<maintype>Creature</maintype>
+				<manacost>4RR</manacost>
+				<cmc>6</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+				<pt>6/4</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Narkron Ascendant</name>
+			<text>Resonate 2 (Whenever this creature attacks, add {C}{C}. This mana lasts until end of combat.)
+{8}: Up to two target creatures can&apos;t block this turn.</text>
+			<set rarity="common" picurl="https://provocativemtg.github.io/sets/VWP-files/img/113.png" num="105">VWP</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Merfolk Wizard</type>
+				<maintype>Creature</maintype>
+				<manacost>4R</manacost>
+				<cmc>5</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+				<pt>5/5</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Last Thing You See</name>
+			<text>Last Thing You See deals 4 damage to target creature. If that creature would die this turn, exile it instead.</text>
+			<set rarity="common" picurl="https://provocativemtg.github.io/sets/VWP-files/img/114.png" num="103">VWP</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>2R</manacost>
+				<cmc>3</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Ironblood Submersible</name>
+			<text>{T}: Add one mana of any color.
+Crew 1 (Tap any number of creatures you control with total power 1 or more: This Vehicle becomes an artifact creature until end of turn.)</text>
+			<set rarity="common" picurl="https://provocativemtg.github.io/sets/VWP-files/img/115.png" num="171">VWP</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact — Vehicle</type>
+				<maintype>Artifact</maintype>
+				<manacost>3</manacost>
+				<cmc>3</cmc>
+				<pt>4/4</pt>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Wandering Simulacrum</name>
+			<text>Elusive (This creature can&apos;t be blocked by creatures with summoning sickness.)
+When this creature enters, you may discard a card. If you do, search your library for a basic land card, reveal it, put it into your hand, then shuffle.</text>
+			<set rarity="common" picurl="https://provocativemtg.github.io/sets/VWP-files/img/116.png" num="176">VWP</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact Creature — Construct</type>
+				<maintype>Creature</maintype>
+				<manacost>2</manacost>
+				<cmc>2</cmc>
+				<pt>2/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Persistent Voyager</name>
+			<text>Elusive (This creature can&apos;t be blocked by creatures with summoning sickness.)
+At the beginning of each end step, if a permanent you controlled with one or more counters on it died this turn, return this card from your graveyard to the battlefield tapped.</text>
+			<set rarity="uncommon" picurl="https://provocativemtg.github.io/sets/VWP-files/img/117.png" num="159">VWP</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Zombie</type>
+				<maintype>Creature</maintype>
+				<manacost>BG</manacost>
+				<cmc>2</cmc>
+				<colors>BG</colors>
+				<coloridentity>BG</coloridentity>
+				<pt>2/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Mind-Fractured General</name>
+			<text>Whenever you draw a card, put a +1/+1 counter on this creature. If this is the second time this ability has resolved this turn, create a 1/1 colorless Spirit creature token.</text>
+			<set rarity="uncommon" picurl="https://provocativemtg.github.io/sets/VWP-files/img/118.png" num="48">VWP</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Officer</type>
+				<maintype>Creature</maintype>
+				<manacost>2U</manacost>
+				<cmc>3</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Mimic Serpent</name>
+			<text>Flash
+This creature enters tapped if it isn&apos;t your turn.
+You may have this creature enter as a copy of a creature you control, except it has base power and toughness 8/8.</text>
+			<set rarity="uncommon" picurl="https://provocativemtg.github.io/sets/VWP-files/img/119.png" num="157">VWP</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Serpent Shapeshifter</type>
+				<maintype>Creature</maintype>
+				<manacost>6RG</manacost>
+				<cmc>8</cmc>
+				<colors>RG</colors>
+				<coloridentity>RG</coloridentity>
+				<pt>8/8</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Coral Snapper</name>
+			<text>{2}, Sacrifice another nonland permanent: This creature deals 1 damage to any target. Activate only during your turn.</text>
+			<set rarity="uncommon" picurl="https://provocativemtg.github.io/sets/VWP-files/img/120.png" num="99">VWP</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Lizard Fish</type>
+				<maintype>Creature</maintype>
+				<manacost>R</manacost>
+				<cmc>1</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+				<pt>2/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Pearlsteel Nautiloid</name>
+			<text>When this Vehicle enters, it deals X damage to target creature or planeswalker an opponent controls, where X is the number of artifacts you control.
+Crew 2 (Tap any number of creatures you control with total power 2 or more: This Vehicle becomes an artifact creature until end of turn.)</text>
+			<set rarity="uncommon" picurl="https://provocativemtg.github.io/sets/VWP-files/img/121.png" num="107">VWP</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact — Vehicle</type>
+				<maintype>Artifact</maintype>
+				<manacost>3R</manacost>
+				<cmc>4</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+				<pt>4/4</pt>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Ironblood Marshals</name>
+			<text>Elusive (This creature can&apos;t be blocked by creatures with summoning sickness.)
+When this creature enters, other creatures you control get +2/+1 until end of turn. Other Human and Merfolk creatures you control gain vigilance until end of turn.</text>
+			<set rarity="uncommon" picurl="https://provocativemtg.github.io/sets/VWP-files/img/122.png" num="13">VWP</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Survivor</type>
+				<maintype>Creature</maintype>
+				<manacost>3WW</manacost>
+				<cmc>5</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>4/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Chitinous Chitterer</name>
+			<text>Whenever you cast a noncreature spell, this creature deals 1 damage to each opponent. If that spell was cast from a graveyard, this creature deals 2 damage to each opponent instead.</text>
+			<set rarity="uncommon" picurl="https://provocativemtg.github.io/sets/VWP-files/img/123.png" num="97">VWP</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Crab Horror</type>
+				<maintype>Creature</maintype>
+				<manacost>2R</manacost>
+				<cmc>3</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+				<pt>2/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Snared into Doom</name>
+			<text>When this enchantment enters, hatch 8. (Put eight +1/+1 counters on a Nest you control. If you don&apos;t control one, first create a Nest artifact token with &quot;{2}: This token becomes a 0/0 green Beast creature.&quot;)
+Whenever a Nest you control becomes a creature, until end of turn, it must be blocked if able.</text>
+			<set rarity="uncommon" picurl="https://provocativemtg.github.io/sets/VWP-files/img/124.png" num="138">VWP</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Enchantment</type>
+				<maintype>Enchantment</maintype>
+				<manacost>3GG</manacost>
+				<cmc>5</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Colossus Submersible</name>
+			<text>{T}: Draw a card, then discard a card.
+Crew 4 (Tap any number of creatures you control with total power 4 or more: This Vehicle becomes an artifact creature until end of turn.)</text>
+			<set rarity="uncommon" picurl="https://provocativemtg.github.io/sets/VWP-files/img/125.png" num="32">VWP</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact — Vehicle</type>
+				<maintype>Artifact</maintype>
+				<manacost>2U</manacost>
+				<cmc>3</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>6/6</pt>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Return and Refuel</name>
+			<text>Create a 1/1 white Human Survivor creature token, then put a +1/+1 counter on a creature or Vehicle you control.
+Flashback—Tap three untapped artifacts and/or creatures you control. (You may cast this card from your graveyard for its flashback cost. Then exile it.)</text>
+			<set rarity="uncommon" picurl="https://provocativemtg.github.io/sets/VWP-files/img/126.png" num="23">VWP</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>1W</manacost>
+				<cmc>2</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Fury of the Deep</name>
+			<text>Trample
+When this creature enters, add eight {C}.</text>
+			<set rarity="uncommon" picurl="https://provocativemtg.github.io/sets/VWP-files/img/127.png" num="124">VWP</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Octopus</type>
+				<maintype>Creature</maintype>
+				<manacost>5GGG</manacost>
+				<cmc>8</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+				<pt>8/8</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Frontier Diver</name>
+			<text>When this creature enters, target instant or sorcery card in your graveyard gains voyage until end of turn. Its voyage cost is equal to its mana cost. (Whenever you attack, you may cast a copy of that card from your graveyard by exiling it and paying the voyage cost.)
+Whenever you cast a spell from your graveyard, target creature can&apos;t block this turn.</text>
+			<set rarity="uncommon" picurl="https://provocativemtg.github.io/sets/VWP-files/img/128.png" num="154">VWP</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Warlock Survivor</type>
+				<maintype>Creature</maintype>
+				<manacost>UR</manacost>
+				<cmc>2</cmc>
+				<colors>UR</colors>
+				<coloridentity>UR</coloridentity>
+				<pt>3/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Far-Seeking Angler</name>
+			<text>When this creature enters, look at the top four cards of your library. You may reveal a Plains card from among them. Shuffle the rest into your library. If an opponent controls more lands than you, you may sink that Plains card. Otherwise, put it into your hand. (To sink it, put it onto the battlefield face down. It&apos;s a land with &quot;{T}: Add {C}.&quot;)</text>
+			<set rarity="uncommon" picurl="https://provocativemtg.github.io/sets/VWP-files/img/129.png" num="7">VWP</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Merfolk Scout</type>
+				<maintype>Creature</maintype>
+				<manacost>1W</manacost>
+				<cmc>2</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>2/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Bronzeforge Brigade</name>
+			<text>Affinity for artifacts (This spell costs {1} less to cast for each artifact you control.)
+Voyage {6}{R} (Whenever you attack, you may cast a copy of this from your graveyard by exiling it and paying the voyage cost.)</text>
+			<set rarity="uncommon" picurl="https://provocativemtg.github.io/sets/VWP-files/img/130.png" num="94">VWP</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Survivor</type>
+				<maintype>Creature</maintype>
+				<manacost>4R</manacost>
+				<cmc>5</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+				<pt>4/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>See Too Much</name>
+			<text>Target player reveals their hand. You choose a nonland card from it. That player discards that card.
+Voyage {2}{U}{B} (Whenever you attack, you may cast a copy of this from your graveyard by exiling it and paying the voyage cost.)</text>
+			<set rarity="uncommon" picurl="https://provocativemtg.github.io/sets/VWP-files/img/131.png" num="162">VWP</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>UB</manacost>
+				<cmc>2</cmc>
+				<colors>UB</colors>
+				<coloridentity>UB</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Freeport Illuminator</name>
+			<text>When this creature enters, mill three cards. You may put a noncreature, nonland card from among the cards milled this way into your hand.
+Whenever you cast a spell with mana value 6 or greater, tap target creature an opponent controls and put a stun counter on it. (If a permanent with a stun counter would become untapped, remove one from it instead.)</text>
+			<set rarity="uncommon" picurl="https://provocativemtg.github.io/sets/VWP-files/img/132.png" num="38">VWP</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Survivor</type>
+				<maintype>Creature</maintype>
+				<manacost>1U</manacost>
+				<cmc>2</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Piercer of the Murk</name>
+			<text>Menace
+When this creature enters, you may discard your hand. If you do, create a Clue token for each creature you attacked with this turn. (A Clue is an artifact with &quot;{2}, Sacrifice this token: Draw a card.&quot;)</text>
+			<set rarity="uncommon" picurl="https://provocativemtg.github.io/sets/VWP-files/img/133.png" num="108">VWP</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Survivor</type>
+				<maintype>Creature</maintype>
+				<manacost>2R</manacost>
+				<cmc>3</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+				<pt>3/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Agent of Varus</name>
+			<text>When this creature enters, you may sacrifice an artifact or creature. If you do, each opponent sacrifices a creature.
+Whenever one or more permanents you control with counters on them die, you draw a card and lose 1 life. This ability triggers only once each turn.</text>
+			<set rarity="uncommon" picurl="https://provocativemtg.github.io/sets/VWP-files/img/134.png" num="59">VWP</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Survivor Mercenary</type>
+				<maintype>Creature</maintype>
+				<manacost>3B</manacost>
+				<cmc>4</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>3/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Haunted Wreckpicker</name>
+			<text>Whenever this creature attacks, you may pay {2}. If you do, create a 1/1 white Human Survivor creature token.</text>
+			<set rarity="uncommon" picurl="https://provocativemtg.github.io/sets/VWP-files/img/135.png" num="11">VWP</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Survivor</type>
+				<maintype>Creature</maintype>
+				<manacost>W</manacost>
+				<cmc>1</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>2/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Human Survivor VWP</name>
+			<text></text>
+			<set rarity="common" picurl="https://provocativemtg.github.io/sets/VWP-files/img/136.png" num="1">VWP</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Token Creature — Human Survivor</type>
+				<maintype>Creature</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+			<token>1</token>
+		</card>
+		<card>
+			<name>Flare of Hope</name>
+			<text>Choose one —
+• Search your library for up to two basic land cards, put them onto the battlefield tapped, then shuffle.
+• Return up to four target land cards from your graveyard to the battlefield tapped.</text>
+			<set rarity="uncommon" picurl="https://provocativemtg.github.io/sets/VWP-files/img/137.png" num="123">VWP</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>3G</manacost>
+				<cmc>4</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Brigade Lieutenant</name>
+			<text>When this creature enters, draw two cards.
+When this creature dies, create two 1/1 white Human Survivor creature tokens.</text>
+			<set rarity="uncommon" picurl="https://provocativemtg.github.io/sets/VWP-files/img/138.png" num="149">VWP</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Survivor</type>
+				<maintype>Creature</maintype>
+				<manacost>3WU</manacost>
+				<cmc>5</cmc>
+				<colors>WU</colors>
+				<coloridentity>WU</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Rig Raptor</name>
+			<text>When this creature enters, you may search your library for a card named Rig Raptor, put it into your graveyard, then shuffle.
+Whenever this creature deals combat damage to a player, put a +1/+1 counter on it.
+Voyage {1}{B} (Whenever you attack, you may cast a copy of this from your graveyard by exiling it and paying the voyage cost.)</text>
+			<set rarity="uncommon" picurl="https://provocativemtg.github.io/sets/VWP-files/img/139.png" num="83">VWP</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Bird Horror</type>
+				<maintype>Creature</maintype>
+				<manacost>1B</manacost>
+				<cmc>2</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>2/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Fish Food</name>
+			<text>Destroy target creature or planeswalker. Hatch 5. (Put five +1/+1 counters on a Nest you control. If you don&apos;t control one, first create a Nest artifact token with &quot;{2}: This token becomes a 0/0 green Beast creature.&quot;)</text>
+			<set rarity="uncommon" picurl="https://provocativemtg.github.io/sets/VWP-files/img/140.png" num="73">VWP</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>4BB</manacost>
+				<cmc>6</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Hullpiercer Leech</name>
+			<text>This spell costs {1} less to cast for each noncreature, nonland card in your graveyard.
+Elusive (This creature can&apos;t be blocked by creatures with summoning sickness.)
+If you would draw a card, instead look at the top two cards of your library, then put one into your hand and the other into your graveyard.</text>
+			<set rarity="uncommon" picurl="https://provocativemtg.github.io/sets/VWP-files/img/141.png" num="42">VWP</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Kraken</type>
+				<maintype>Creature</maintype>
+				<manacost>5UU</manacost>
+				<cmc>7</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>5/5</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Bloodrush</name>
+			<text>Target creature gets +2/+1 and gains trample until end of turn.
+Voyage {R} (Whenever you attack, you may cast a copy of this from your graveyard by exiling it and paying the voyage cost.)</text>
+			<set rarity="uncommon" picurl="https://provocativemtg.github.io/sets/VWP-files/img/142.png" num="92">VWP</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>R</manacost>
+				<cmc>1</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Unstable Facility</name>
+			<text>At the beginning of your upkeep, you gain 1 life and put a containment counter on this artifact. Then if there are three or more containment counters on it, sacrifice it at the beginning of the next end step.
+{2}, {T}, Sacrifice this artifact: Draw a card for each containment counter on it.</text>
+			<set rarity="uncommon" picurl="https://provocativemtg.github.io/sets/VWP-files/img/143.png" num="175">VWP</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact</type>
+				<maintype>Artifact</maintype>
+				<manacost>1</manacost>
+				<cmc>1</cmc>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Electrifying Husk</name>
+			<text>When this creature enters, each player sacrifices a creature.
+Voyage {5}{B} (Whenever you attack, you may cast a copy of this from your graveyard by exiling it and paying the voyage cost.)</text>
+			<set rarity="uncommon" picurl="https://provocativemtg.github.io/sets/VWP-files/img/144.png" num="69">VWP</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Zombie Survivor</type>
+				<maintype>Creature</maintype>
+				<manacost>1BB</manacost>
+				<cmc>3</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>3/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Institute Assistant</name>
+			<text>This creature&apos;s power is equal to the number of artifacts you control.
+{2}: Return target artifact card with mana value 1 or less from your graveyard to your hand.</text>
+			<set rarity="uncommon" picurl="https://provocativemtg.github.io/sets/VWP-files/img/145.png" num="12">VWP</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact Creature — Construct</type>
+				<maintype>Creature</maintype>
+				<manacost>1WW</manacost>
+				<cmc>3</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>*/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Reanimated Wreck</name>
+			<text>Affinity for artifacts (This spell costs {1} less to cast for each artifact you control.)
+When this creature enters, exile target nonland permanent an opponent controls until this creature leaves the battlefield.</text>
+			<set rarity="uncommon" picurl="https://provocativemtg.github.io/sets/VWP-files/img/146.png" num="22">VWP</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact Creature — Spirit</type>
+				<maintype>Creature</maintype>
+				<manacost>6WW</manacost>
+				<cmc>8</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>5/5</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Narkron Spellweaver</name>
+			<text>Elusive (This creature can&apos;t be blocked by creatures with summoning sickness.)
+As long as you control another Merfolk, this creature gets +1/+0.
+{U}, Sacrifice this creature: Counter target spell or ability that targets you or a permanent you control.</text>
+			<set rarity="uncommon" picurl="https://provocativemtg.github.io/sets/VWP-files/img/147.png" num="49">VWP</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Merfolk Scout</type>
+				<maintype>Creature</maintype>
+				<manacost>U</manacost>
+				<cmc>1</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Narkron Assailant</name>
+			<text>When this creature enters, hatch 2. (Put two +1/+1 counters on a Nest you control. If you don&apos;t control one, first create a Nest artifact token with &quot;{2}: This token becomes a 0/0 green Beast creature.&quot;)
+Whenever this creature attacks, put a +1/+1 counter on each creature you control with a counter on it.</text>
+			<set rarity="uncommon" picurl="https://provocativemtg.github.io/sets/VWP-files/img/148.png" num="19">VWP</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Merfolk Warrior</type>
+				<maintype>Creature</maintype>
+				<manacost>2WW</manacost>
+				<cmc>4</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>3/4</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Fervent Matron</name>
+			<text>Lifelink
+When this creature enters, put a +1/+1 counter on target creature you control. Hatch X, where X is that creature&apos;s power. (Put X +1/+1 counters on a Nest you control. If you don&apos;t control one, first create a Nest artifact token with &quot;{2}: This token becomes a 0/0 green Beast creature.&quot;)</text>
+			<set rarity="uncommon" picurl="https://provocativemtg.github.io/sets/VWP-files/img/149.png" num="8">VWP</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Merfolk Scout</type>
+				<maintype>Creature</maintype>
+				<manacost>2W</manacost>
+				<cmc>3</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>1/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Nautiloid Pod</name>
+			<text>Elusive (This Vehicle can&apos;t be blocked by creatures with summoning sickness.)
+Whenever this Vehicle attacks, untap target artifact or creature you control.
+Crew 1</text>
+			<set rarity="uncommon" picurl="https://provocativemtg.github.io/sets/VWP-files/img/150.png" num="20">VWP</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact — Vehicle</type>
+				<maintype>Artifact</maintype>
+				<manacost>1W</manacost>
+				<cmc>2</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>3/3</pt>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Ensnared by Fate</name>
+			<text>Choose one —
+• Destroy target creature or planeswalker with mana value 3 or greater.
+• Target opponent draws a card. You draw two cards.</text>
+			<set rarity="uncommon" picurl="https://provocativemtg.github.io/sets/VWP-files/img/151.png" num="5">VWP</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>2W</manacost>
+				<cmc>3</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Thick Skin</name>
+			<text>Enchant creature
+Enchanted creature gets +0/+10 and has &quot;Whenever this creature deals combat damage to a player, draw a card.&quot;</text>
+			<set rarity="uncommon" picurl="https://provocativemtg.github.io/sets/VWP-files/img/152.png" num="56">VWP</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Enchantment — Aura</type>
+				<maintype>Enchantment</maintype>
+				<manacost>1U</manacost>
+				<cmc>2</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Solace in Hardship</name>
+			<text>Choose target nonland permanent. Its owner may put it on top of their library. If they do, you create a token that&apos;s a copy of it, except it&apos;s a 1/1 Merfolk creature in addition to its other types. If they didn&apos;t put the card on top of their library, they put it on the bottom.</text>
+			<set rarity="uncommon" picurl="https://provocativemtg.github.io/sets/VWP-files/img/153.png" num="54">VWP</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>2U</manacost>
+				<cmc>3</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Lay Claim</name>
+			<text>Enchant permanent
+You control enchanted permanent.
+Cycling {2} ({2}, Discard this card: Draw a card.)</text>
+			<set rarity="uncommon" picurl="https://provocativemtg.github.io/sets/VWP-files/img/154.png" num="45">VWP</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Enchantment — Aura</type>
+				<maintype>Enchantment</maintype>
+				<manacost>5UU</manacost>
+				<cmc>7</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Twinblade Snoutfish</name>
+			<text>As long as you&apos;ve cast a noncreature spell this turn, this spell costs {2} less to cast.
+Whenever you cast a noncreature spell, you may draw a card. If you do, discard a card.</text>
+			<set rarity="uncommon" picurl="https://provocativemtg.github.io/sets/VWP-files/img/155.png" num="57">VWP</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Fish</type>
+				<maintype>Creature</maintype>
+				<manacost>4U</manacost>
+				<cmc>5</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>4/4</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Eyes in the Pattern</name>
+			<text>Counter target spell. If it&apos;s your turn, draw a card.</text>
+			<set rarity="uncommon" picurl="https://provocativemtg.github.io/sets/VWP-files/img/156.png" num="37">VWP</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>1UU</manacost>
+				<cmc>3</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Pearl Gatherer</name>
+			<text>When this creature enters, hatch 2. (Put two +1/+1 counters on a Nest you control. If you don&apos;t control one, first create a Nest artifact token with &quot;{2}: This token becomes a 0/0 green Beast creature.&quot;)
+Creatures you control with counters on them have lifelink.</text>
+			<set rarity="uncommon" picurl="https://provocativemtg.github.io/sets/VWP-files/img/157.png" num="80">VWP</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Octopus Shapeshifter</type>
+				<maintype>Creature</maintype>
+				<manacost>1B</manacost>
+				<cmc>2</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Blighted Leviathan</name>
+			<text>As an additional to cast this spell, sacrifice an artifact or creature.
+Deathtouch, lifelink
+Elusive (This creature can&apos;t be blocked by creatures with summoning sickness.)
+When this creature enters, create two 2/1 black Shark creature tokens.</text>
+			<set rarity="uncommon" picurl="https://provocativemtg.github.io/sets/VWP-files/img/158.png" num="63">VWP</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Zombie Leviathan</type>
+				<maintype>Creature</maintype>
+				<manacost>5BB</manacost>
+				<cmc>7</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>5/5</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Current of the Damned</name>
+			<text>When this enchantment enters, create a 1/1 white Human Survivor creature token for each creature you controlled that died this turn.
+Whenever a creature you control dies, each opponent loses 1 life and you gain 1 life.</text>
+			<set rarity="uncommon" picurl="https://provocativemtg.github.io/sets/VWP-files/img/159.png" num="67">VWP</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Enchantment</type>
+				<maintype>Enchantment</maintype>
+				<manacost>1B</manacost>
+				<cmc>2</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Verdris&apos;s Angler</name>
+			<text>When this creature enters, you draw two cards and lose 2 life.
+At the beginning of your end step, put a +1/+1 counter on this creature for each player who lost life this turn.</text>
+			<set rarity="uncommon" picurl="https://provocativemtg.github.io/sets/VWP-files/img/160.png" num="87">VWP</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Merfolk Warlock</type>
+				<maintype>Creature</maintype>
+				<manacost>4B</manacost>
+				<cmc>5</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Shark Attack</name>
+			<text>Shark Attack deals 5 damage to target creature or planeswalker.
+Create a Blood token. (It&apos;s an artifact with &quot;{1}, {T}, Discard a card, Sacrifice this token: Draw a card.&quot;)</text>
+			<set rarity="uncommon" picurl="https://provocativemtg.github.io/sets/VWP-files/img/161.png" num="111">VWP</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>2R</manacost>
+				<cmc>3</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Ancient Trident</name>
+			<text>When this Equipment enters, create a 1/1 blue Merfolk creature token with elusive, then attach this Equipment to it. (A creature with elusive can&apos;t be blocked by creatures with summoning sickness.)
+Equipped creature gets +3/+3.
+Equip {3}</text>
+			<set rarity="uncommon" picurl="https://provocativemtg.github.io/sets/VWP-files/img/162.png" num="166">VWP</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact — Equipment</type>
+				<maintype>Artifact</maintype>
+				<manacost>4</manacost>
+				<cmc>4</cmc>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Haunted Armor</name>
+			<text>Equipped creature gets +3/+3.
+Equip {3}
+{1}: If you control no creatures, this Equipment loses all types and abilities and becomes a 3/3 Spirit artifact creature.</text>
+			<set rarity="uncommon" picurl="https://provocativemtg.github.io/sets/VWP-files/img/163.png" num="10">VWP</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact — Equipment</type>
+				<maintype>Artifact</maintype>
+				<manacost>2W</manacost>
+				<cmc>3</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Summoned Terror</name>
+			<text>Resonate 3 (Whenever this creature attacks, add {C}{C}{C}. This mana lasts until end of combat.)
+{8}: Create a 2/1 black Shark creature token for each Shark you control.</text>
+			<set rarity="uncommon" picurl="https://provocativemtg.github.io/sets/VWP-files/img/164.png" num="115">VWP</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Shark Zombie Horror</type>
+				<maintype>Creature</maintype>
+				<manacost>2RR</manacost>
+				<cmc>4</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+				<pt>4/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Adventurous Impulse</name>
+			<text>When this enchantment enters and at the beginning of your upkeep, sink the top card of your library. (Put it onto the battlefield face down. It&apos;s a land with &quot;{T}: Add {C}.&quot;)
+At the beginning of your end step, sacrifice a land.</text>
+			<set rarity="uncommon" picurl="https://provocativemtg.github.io/sets/VWP-files/img/165.png" num="89">VWP</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Enchantment</type>
+				<maintype>Enchantment</maintype>
+				<manacost>1R</manacost>
+				<cmc>2</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Chaotic Rebirth</name>
+			<text>Exile cards from the top of your library until you exile a nonland card. You may cast it without paying its mana cost. If you don&apos;t, put that card into your hand.
+Voyage {3}{R} (Whenever you attack, you may cast a copy of this from your graveyard by exiling it and paying the voyage cost.)</text>
+			<set rarity="uncommon" picurl="https://provocativemtg.github.io/sets/VWP-files/img/166.png" num="96">VWP</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>4R</manacost>
+				<cmc>5</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Lethal Takeover</name>
+			<text>Lethal Takeover deals X damage to target creature an opponent controls. If X is 5 or greater, add X {R}.</text>
+			<set rarity="uncommon" picurl="https://provocativemtg.github.io/sets/VWP-files/img/167.png" num="104">VWP</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>XR</manacost>
+				<cmc>1</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Snaggletooth Snapper</name>
+			<text>Trample
+As long as you control four or more lands, this creature has resonate 4. (Whenever this creature attacks, add {C}{C}{C}{C}. This mana lasts until end of combat.)
+As long as you control six or more lands, this creature gets +3/+3.</text>
+			<set rarity="uncommon" picurl="https://provocativemtg.github.io/sets/VWP-files/img/168.png" num="137">VWP</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Fish</type>
+				<maintype>Creature</maintype>
+				<manacost>1G</manacost>
+				<cmc>2</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+				<pt>3/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Stillwater Traveler</name>
+			<text>Hexproof from artifacts
+This creature enters with four +1/+1 counters on it.
+Whenever this creature attacks, double the number of +1/+1 counters on target creature.</text>
+			<set rarity="uncommon" picurl="https://provocativemtg.github.io/sets/VWP-files/img/169.png" num="139">VWP</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Whale</type>
+				<maintype>Creature</maintype>
+				<manacost>4GG</manacost>
+				<cmc>6</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+				<pt>0/0</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Coral Golem</name>
+			<text>This creature assigns combat damage equal to its toughness rather than its power.</text>
+			<set rarity="uncommon" picurl="https://provocativemtg.github.io/sets/VWP-files/img/170.png" num="118">VWP</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Golem</type>
+				<maintype>Creature</maintype>
+				<manacost>2G</manacost>
+				<cmc>3</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+				<pt>0/4</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Migration Home</name>
+			<text>Return target card from your graveyard to your hand.
+Voyage {3}{G} (Whenever you attack, you may cast a copy of this from your graveyard by exiling it and paying the voyage cost.)</text>
+			<set rarity="uncommon" picurl="https://provocativemtg.github.io/sets/VWP-files/img/171.png" num="130">VWP</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>2G</manacost>
+				<cmc>3</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Institute Construct</name>
+			<text>Elusive (This creature can&apos;t be blocked by creatures with summoning sickness.)
+When this creature enters, choose one —
+• Remove all counters from target permanent.
+• You gain 4 life.</text>
+			<set rarity="uncommon" picurl="https://provocativemtg.github.io/sets/VWP-files/img/172.png" num="170">VWP</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact Creature — Fish Construct</type>
+				<maintype>Creature</maintype>
+				<manacost>5</manacost>
+				<cmc>5</cmc>
+				<pt>4/4</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Zhong&apos;s Battleship</name>
+			<text>When this Vehicle enters, it deals 2 damage to any target.
+Crew 2 (Tap any number of creatures you control with total power 2 or more: This Vehicle becomes an artifact creature until end of turn.)</text>
+			<set rarity="uncommon" picurl="https://provocativemtg.github.io/sets/VWP-files/img/173.png" num="177">VWP</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact — Vehicle</type>
+				<maintype>Artifact</maintype>
+				<manacost>3</manacost>
+				<cmc>3</cmc>
+				<pt>4/3</pt>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Repurposed Rig</name>
+			<text>Affinity for artifacts (This spell costs {1} less to cast for each artifact you control.)
+When this artifact enters, create a colorless artifact token named Munitions with &quot;When this token leaves the battlefield, it deals 2 damage to any target.&quot;
+{T}: Exile the top card of your library. You may play that card this turn.</text>
+			<set rarity="uncommon" picurl="https://provocativemtg.github.io/sets/VWP-files/img/174.png" num="160">VWP</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact</type>
+				<maintype>Artifact</maintype>
+				<manacost>4RW</manacost>
+				<cmc>6</cmc>
+				<colors>WR</colors>
+				<coloridentity>WR</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Violent Struggle</name>
+			<text>Destroy target creature. Its controller loses 1 life for each creature that died this turn.</text>
+			<set rarity="uncommon" picurl="https://provocativemtg.github.io/sets/VWP-files/img/175.png" num="164">VWP</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>1BR</manacost>
+				<cmc>3</cmc>
+				<colors>BR</colors>
+				<coloridentity>BR</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Edenic Discovery</name>
+			<text>Look at the top six cards of your library. You may reveal a creature card from among them. If that card has mana value 2 or less, you may put it onto the battlefield with an additional +1/+1 counter on it. If you didn&apos;t put the revealed card onto the battlefield this way, put it into your hand. Put the rest on the bottom of your library in a random order.</text>
+			<set rarity="uncommon" picurl="https://provocativemtg.github.io/sets/VWP-files/img/176.png" num="152">VWP</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>GW</manacost>
+				<cmc>2</cmc>
+				<colors>WG</colors>
+				<coloridentity>WG</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Benthic Revelation</name>
+			<text>Draw three cards, then exile two cards from your hand. You may play those cards until your next end step.</text>
+			<set rarity="uncommon" picurl="https://provocativemtg.github.io/sets/VWP-files/img/177.png" num="148">VWP</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>1UR</manacost>
+				<cmc>3</cmc>
+				<colors>UR</colors>
+				<coloridentity>UR</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+	</cards>
+</cockatrice_carddatabase>
